@@ -2,155 +2,223 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="دليل الاستعداد للمقابلات الوظيفية وأسئلة التخصصات الجامعية والكليات التقنية في السعودية.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="دليل الاستعداد للمقابلات الوظيفية: اللبس والوصول والأخطاء الشائعة والأسئلة غير المتوقعة، وأسئلة التخصصات الجامعية والكليات التقنية في السعودية.">
+<meta property="og:title" content="مستعد | دليل المقابلات الوظيفية">
+<meta property="og:description" content="جهّز نفسك للمقابلة: قائمة تجهيز، أسئلة شائعة، وأسئلة تخصصات مع إجابات نموذجية.">
+<meta name="theme-color" content="#0e4d45">
 <title>مستعد | دليل المقابلات الوظيفية</title>
 <style>
 :root{
-  --bg:#eef1f5;
-  --card:#f7f8fa;
-  --ink:#263243;
-  --muted:#667386;
-  --brand:#527bb8;
-  --brand2:#315f9e;
-  --line:#dce2ea;
-  --soft:#e7edf5;
-  --green:#39745b;
-  --shadow:0 10px 28px rgba(38,55,78,.07);
+  --bg:#f1f3ee; --paper:#fbfbf8; --ink:#14211e; --muted:#566660; --line:#d6dcd3;
+  --pine:#0e4d45; --pine2:#0a3832; --saffron:#e3a21a; --mint:#dfeae3; --warn:#9c3b2e; --warnbg:#f6e6e1;
+  --shadow:0 1px 0 rgba(20,33,30,.05);
+  --display:Tahoma,Arial,sans-serif;
+  --text:Tahoma,Arial,sans-serif;
+}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1815;--paper:#16231f;--ink:#e8eee9;--muted:#a3b3ac;--line:#2a3b36;--mint:#1c2f2a;--pine:#5fb8a6;--pine2:#0a3832;--warn:#f0a395;--warnbg:#3a2420}
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;font-family:Tahoma,Arial,sans-serif;
-  background:linear-gradient(135deg,#e9edf2 0%,#e4e9f0 55%,#f0f2f5 100%);
-  background-attachment:fixed;color:var(--ink);line-height:1.85;
-}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);line-height:1.9;font-size:1rem;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.wrap{width:min(1080px,92%);margin:auto}
 a{color:inherit}
-.container{width:min(1120px,92%);margin:auto}
-header{
-  background:linear-gradient(130deg,#243d5d 0%,#3d6595 68%,#6285ad 100%);
-  color:#fff;padding:30px 0 52px;
-}
-nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-size:1.45rem;font-weight:900;letter-spacing:.2px}
-.navlinks{display:flex;gap:16px;flex-wrap:wrap}
-.navlinks a{text-decoration:none;color:#edf3fa;font-size:.93rem;transition:color .2s}
-.navlinks a:hover{color:#d5e5f8}
-.hero{padding:44px 0 10px;max-width:760px}
-.eyebrow{display:inline-block;background:#ffffff20;border:1px solid #ffffff48;padding:4px 12px;border-radius:30px;font-size:.84rem}
-.hero h1{font-size:clamp(2rem,5vw,3.45rem);line-height:1.25;margin:18px 0;color:#fff}
-.hero p{color:#e2eaf4;font-size:1.08rem;max-width:700px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.btn{border:0;border-radius:12px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s,transform .2s,box-shadow .2s}
-.btn-light{background:#edf1f6;color:#315780}
-.btn-light:hover{background:#fff;transform:translateY(-1px)}
-.btn-ghost{border:1px solid #ffffff85;color:#fff;background:#ffffff12}
-.btn-ghost:hover{background:#ffffff22}
-main{padding:28px 0 70px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-55px;position:relative}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
-.stat strong{font-size:1.55rem;color:var(--brand2);display:block}
-.stat span{color:var(--muted);font-size:.9rem}
-section{margin-top:38px;scroll-margin-top:18px}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:16px}
-.section-head h2{margin:0;font-size:1.65rem;color:#2d4058}
-.section-head p{margin:4px 0 0;color:var(--muted)}
-.panel,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
-.panel{padding:22px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.step{background:#edf1f6;border:1px solid var(--line);padding:15px;border-radius:14px}
-.step b{display:block;color:var(--brand2);margin-bottom:5px}
-.step p{margin:0;font-size:.92rem;color:#526176}
-.tip{border-right:4px solid var(--brand);background:var(--soft);padding:14px 16px;border-radius:10px;margin-top:16px;color:#40546d}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
-.search,.filter{border:1px solid #d4dce7;border-radius:12px;padding:12px 14px;font:inherit;background:#f7f8fa;color:var(--ink);transition:border-color .2s,box-shadow .2s}
-.search{flex:1;min-width:210px}
-.filter{padding:10px 12px;max-width:100%}
-.search::placeholder{color:#8792a2}
-.search:focus,.filter:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px #527bb822}
-.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.category{padding:18px;transition:transform .2s,box-shadow .2s}
-.category:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(38,55,78,.11)}
-.category h3{margin:5px 0;color:#2d4058}
-.category p{color:var(--muted);font-size:.92rem;margin:0 0 12px}
-.tag{display:inline-block;background:#e4ebf4;color:#315f96;padding:2px 9px;border-radius:20px;font-size:.78rem;font-weight:700}
-.open-btn{width:100%;margin-top:10px;background:#e4ebf4;color:#315f96;border:1px solid #d5dfec}
-.open-btn:hover{background:#d8e4f2}
-.questions{margin-top:14px;border-top:1px solid var(--line);padding-top:8px}
-.qa{border-bottom:1px solid var(--line);padding:10px 0}
-.qa:last-child{border-bottom:0}
-.qa summary{cursor:pointer;font-weight:800;color:#354b65}
-.qa summary:hover{color:var(--brand2)}
-.answer{color:#526176;padding:8px 2px 2px}
-.answer b{color:var(--green)}
-.answer .note{font-size:.88rem;color:var(--muted);display:block;margin-top:5px}
-.general-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.general-card{padding:18px}
-.general-card h3{margin:0 0 8px;color:#2d4058}
-.general-card details{border-top:1px solid var(--line);padding:9px 0}
-.general-card summary{cursor:pointer;font-weight:700;color:#354b65}
-.general-card p{margin:7px 0 0;color:#526176}
-footer{background:#263b55;color:#edf2f8;padding:25px 0}
-footer p{margin:5px 0;color:#d0dbea;font-size:.9rem}
-.empty{display:none;padding:20px;text-align:center;color:var(--muted)}
-.small{font-size:.88rem;color:var(--muted)}
-:focus-visible{outline:3px solid #527bb855;outline-offset:3px}
-@media(max-width:800px){.steps{grid-template-columns:repeat(2,1fr)}.category-grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}}
-@media(max-width:560px){.category-grid,.general-list{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.navlinks{gap:10px}.hero{padding-top:30px}.stats{grid-template-columns:1fr 1fr}.panel{padding:15px}}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.35;margin:0}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--pine2);color:#fff;border-bottom:3px solid var(--saffron)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px}
+.logo{font-family:var(--display);font-size:1.5rem;font-weight:700;text-decoration:none}
+.trainee{text-align:center;line-height:1.5;font-weight:600;font-size:.92rem;flex:none;padding:4px 0}
+.trainee .tid{font-weight:400;font-size:.82rem;color:#d9e6e1}
+.bar nav{display:flex;gap:4px;overflow-x:auto;min-width:0}
+.bar nav a{padding:6px 12px;border-radius:8px;text-decoration:none;font-size:.92rem;color:#d9e6e1;white-space:nowrap}
+.bar nav a:hover{background:#ffffff1a;color:#fff}
+
+/* hero */
+.hero{background:var(--pine);color:#fff;position:relative;overflow:hidden;
+  background-image:
+   linear-gradient(45deg,transparent 46%,#ffffff0d 47%,#ffffff0d 53%,transparent 54%),
+   linear-gradient(-45deg,transparent 46%,#ffffff0d 47%,#ffffff0d 53%,transparent 54%);
+  background-size:56px 56px}
+.hero .wrap{padding:64px 0 56px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.25;color:#fff}
+.hero p{color:#cfe0da;max-width:34em;margin:18px 0 26px;font-size:1.05rem}
+.btn{display:inline-block;border:0;border-radius:6px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn-main{background:var(--saffron);color:#2b1d00}
+.btn-main:hover{background:#f0b232}
+.btn-line{border:1.5px solid #ffffff90;color:#fff;margin-inline-start:8px}
+.btn-line:hover{background:#ffffff1a}
+.ticket{background:var(--paper);color:var(--ink);border-radius:10px;padding:22px 22px 18px;position:relative;box-shadow:0 14px 30px #0006}
+.ticket::before,.ticket::after{content:"";position:absolute;top:58px;width:22px;height:22px;border-radius:50%;background:var(--pine)}
+.ticket::before{right:-11px}.ticket::after{left:-11px}
+.ticket h2{font-size:1.1rem;color:var(--pine);margin-bottom:22px}
+.ticket ul{list-style:none;margin:0;padding:14px 0 0;border-top:2px dashed var(--line)}
+.ticket li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;font-size:.95rem}
+.ticket li b{font-family:var(--display);font-size:1.15rem;color:var(--pine)}
+
+main{padding-bottom:60px}
+section{padding-top:56px}
+.head{margin-bottom:22px;max-width:44em}
+.head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--pine)}
+.head p{margin:6px 0 0;color:var(--muted)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
+
+/* method */
+.method{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;background:var(--paper);overflow:hidden}
+.method div{padding:18px;border-inline-start:1px solid var(--line)}
+.method div:first-child{border-inline-start:0}
+.method b{display:block;font-family:var(--display);color:var(--pine);font-size:1.1rem}
+.method p{margin:4px 0 0;color:var(--muted);font-size:.93rem}
+.note{margin-top:14px;padding:12px 16px;background:var(--mint);border-inline-start:5px solid var(--saffron);border-radius:6px}
+
+/* prep */
+.prep{overflow:hidden}
+.tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);background:var(--mint)}
+.tab{flex:1 0 auto;padding:12px 18px;border:0;background:none;font:inherit;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--pine);background:var(--paper);border-bottom-color:var(--saffron)}
+.panel{padding:22px 20px 26px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.group h3{font-size:1.05rem;color:var(--pine);margin-bottom:8px}
+.group ul{margin:0;padding-inline-start:20px}
+.group li{padding:4px 0}
+.group li::marker{color:var(--saffron)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.pair:first-child{border-top:0}
+.pair div{padding:12px 14px}
+.pair .no{background:var(--warnbg);color:var(--warn);font-weight:600}
+.pair .ok{background:var(--paper)}
+.pairs{border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.steps div{border:1px solid var(--line);border-radius:8px;padding:14px;background:var(--bg)}
+.steps b{font-family:var(--display);color:var(--pine);display:block}
+.steps p{margin:2px 0 0;font-size:.92rem;color:var(--muted)}
+.ex{padding:12px 0;border-top:1px solid var(--line)}
+.ex b{display:block;color:var(--pine)}
+.ex p{margin:2px 0 0;color:var(--muted)}
+.phrases{margin-top:16px;padding:14px 16px;background:var(--mint);border-radius:8px}
+.phrases ul{margin:6px 0 0;padding-inline-start:20px}
+
+/* questions */
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.search,.filter{border:1px solid var(--line);border-radius:8px;padding:11px 14px;font:inherit;background:var(--paper);color:var(--ink)}
+.search{flex:1;min-width:200px}
+.search::placeholder{color:#6b7a74}
+.drill{background:var(--pine);color:#fff;border:0}
+.drill:hover{background:var(--pine2)}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.gen{padding:16px 18px}
+.gen h3{font-size:1.05rem;margin-bottom:6px}
+details{border-top:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;font-weight:600}
+summary:hover{color:var(--pine)}
+details p,.answer{margin:6px 0 0;color:var(--muted)}
+.answer b{color:var(--pine)}
+.answer .tipline{display:block;font-size:.88rem;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+.cat{padding:18px}
+.tag{display:inline-block;font-size:.78rem;font-weight:600;padding:1px 10px;border-radius:5px}
+.tag.uni{background:var(--mint);color:var(--pine)}
+.tag.tech{background:#f6e7c1;color:#6b4a00}
+.cat h3{margin:8px 0 2px;font-size:1.1rem}
+.cat p{margin:0 0 8px;color:var(--muted);font-size:.92rem}
+.open{width:100%;margin-top:8px;background:transparent;color:var(--pine);border:1.5px solid var(--pine)}
+.open:hover{background:var(--mint)}
+.qs{margin-top:12px}
+.qs[hidden]{display:none}
+.qa{padding:9px 0}
+mark{background:#f6e7c1;color:inherit;border-radius:3px}
+.empty{display:none;padding:22px;text-align:center;color:var(--muted)}
+.small{font-size:.88rem;color:var(--muted);margin-top:14px}
+.top{position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:0;background:var(--pine);color:#fff;font-size:1.2rem;cursor:pointer;display:none;box-shadow:0 4px 12px #0004}
+footer{background:var(--pine2);color:#d9e6e1;padding:26px 0;border-top:3px solid var(--saffron)}
+footer p{margin:4px 0 0;font-size:.9rem}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.method,.steps{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr}.method div:nth-child(3){border-inline-start:0}.method div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){.list,.grid,.method,.steps,.pair{grid-template-columns:1fr}.method div{border-inline-start:0;border-top:1px solid var(--line)}.method div:first-child{border-top:0}.bar .wrap{flex-direction:column;align-items:center;padding:6px 0;gap:2px}.hero .wrap{padding:40px 0}}
+@media print{.bar,.hero .btn,.top,.tools,.open{display:none}.qs[hidden]{display:block}body{background:#fff}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header>
- <div class="container">
-  <nav><div class="logo">مستعد<span style="color:#a9c4ff">.</span></div><div class="navlinks"><a href="#method">طريقة الإجابة</a><a href="#general">أسئلة المقابلة</a><a href="#majors">أسئلة التخصصات</a></div></nav>
-  <div class="hero">
-   <span class="eyebrow">دليل عملي للطلاب والخريجين في السعودية</span>
-   <h1>ادخل المقابلة وأنت مستعد.</h1>
-   <p>تدرّب على الأسئلة الشائعة، تعلّم كيف تبني إجابة مقنعة، ثم اختر تخصصك الجامعي أو التقني وراجع أسئلته وإجابات نموذجية.</p>
-   <div class="hero-actions"><a class="btn btn-light" href="#general">ابدأ بأسئلة المقابلة</a><a class="btn btn-ghost" href="#majors">تصفّح التخصصات</a></div>
+<div class="bar"><div class="wrap">
+  <a class="logo" href="#top">مستعد</a>
+  <div class="trainee"><div>عمل المتدرب : عمار ياسر الفهيد</div><div class="tid">رقم المتدرب : <bdi>445214610</bdi></div></div>
+  <nav aria-label="أقسام الصفحة"><a href="#method">طريقة الإجابة</a><a href="#prep">جهّز نفسك</a><a href="#general">أسئلة المقابلة</a><a href="#majors">أسئلة التخصصات</a></nav>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>ادخل المقابلة وأنت مستعد.</h1>
+    <p>من اللبس والوصول إلى الأسئلة الصعبة: تجهّز بخطوات واضحة، تدرّب على الأسئلة الشائعة، وراجع أسئلة تخصصك مع إجابات نموذجية.</p>
+    <a class="btn btn-main" href="#prep">ابدأ التجهيز</a><a class="btn btn-line" href="#majors">تصفّح التخصصات</a>
   </div>
- </div>
-</header>
-<main class="container">
- <div class="stats"><div class="stat"><strong>10+</strong><span>أسئلة مقابلات عامة</span></div><div class="stat"><strong>12</strong><span>مجالًا جامعيًا وتقنيًا</span></div><div class="stat"><strong>60+</strong><span>سؤال تخصص مع إجابة نموذجية</span></div></div>
+  <aside class="ticket" aria-label="محتوى الدليل">
+    <h2>بطاقة الدخول</h2>
+    <ul>
+      <li><span>أسئلة مقابلات عامة</span><b id="n1">20</b></li>
+      <li><span>مجالًا جامعيًا وتقنيًا</span><b id="n2">14</b></li>
+      <li><span>سؤال تخصص بإجابة نموذجية</span><b id="n3">70</b></li>
+      <li><span>بنود في قائمة التجهيز</span><b id="n4">0</b></li>
+    </ul>
+  </aside>
+</div></header>
+
+<main class="wrap">
  <section id="method">
-  <div class="section-head"><div><h2>أفضل طريقة للإجابة</h2><p>لا تحفظ النص حرفيًا؛ افهم الفكرة وطبّقها على تجربتك الحقيقية.</p></div></div>
-  <div class="panel">
-   <div class="steps">
-    <div class="step"><b>1. افهم السؤال</b><p>حدد المطلوب: تعريف بنفسك، موقف سابق، مهارة، أو معرفة فنية.</p></div>
-    <div class="step"><b>2. أعطِ جوابًا مباشرًا</b><p>ابدأ بالخلاصة، ثم أضف مثالًا واضحًا بدل الكلام العام.</p></div>
-    <div class="step"><b>3. استخدم STAR</b><p>الموقف Situation، المهمة Task، الإجراء Action، النتيجة Result.</p></div>
-    <div class="step"><b>4. اربط الوظيفة بك</b><p>اختم بما تعلمته وكيف ستفيد به فريق العمل أو جهة التوظيف.</p></div>
-   </div>
-   <div class="tip"><b>مثال سريع على STAR:</b> «في مشروع جامعي تأخر تسليم جزء من العمل (الموقف)، وكان عليّ تنسيق المهام (المهمة)، فقسّمت العمل وحددت مواعيد متابعة (الإجراء)، وأنجزنا المشروع في الموعد (النتيجة)». استخدم مثالًا حقيقيًا لك ولا تدّعِ إنجازًا لم يحدث.</div>
+  <div class="head"><h2>أفضل طريقة للإجابة</h2><p>لا تحفظ النص حرفيًا؛ افهم الفكرة وطبّقها على تجربتك الحقيقية.</p></div>
+  <div class="method">
+    <div><b>افهم السؤال</b><p>حدد المطلوب: تعريف بنفسك، موقف سابق، مهارة، أو معرفة فنية.</p></div>
+    <div><b>أجب مباشرة</b><p>ابدأ بالخلاصة، ثم أضف مثالًا واضحًا بدل الكلام العام.</p></div>
+    <div><b>استخدم STAR</b><p>الموقف Situation، المهمة Task، الإجراء Action، النتيجة Result.</p></div>
+    <div><b>اربطها بالوظيفة</b><p>اختم بما تعلمته وكيف ستفيد به فريق العمل.</p></div>
+  </div>
+  <div class="note"><b>مثال سريع على STAR:</b> «في مشروع جامعي تأخر تسليم جزء من العمل (الموقف)، وكان عليّ تنسيق المهام (المهمة)، فقسّمت العمل وحددت مواعيد متابعة (الإجراء)، وأنجزنا المشروع في الموعد (النتيجة)». استخدم مثالًا حقيقيًا لك ولا تدّعِ إنجازًا لم يحدث.</div>
+ </section>
+
+ <section id="prep">
+  <div class="head"><h2>جهّز نفسك للمقابلة</h2><p>راجع هذه البنود قبل المقابلة؛ فهي تبدأ فعليًا قبل أن تجلس على الكرسي.</p></div>
+  <div class="card prep">
+   <div class="tabs" role="tablist" id="tabs"></div>
+   <div class="panel" id="panel" role="tabpanel" tabindex="0"></div>
   </div>
  </section>
+
  <section id="general">
-  <div class="section-head"><div><h2>أسئلة المقابلة الوظيفية الشائعة</h2><p>اضغط على السؤال لعرض طريقة الإجابة المقترحة.</p></div></div>
-  <div class="general-list" id="generalList"></div>
+  <div class="head"><h2>أسئلة المقابلة الوظيفية الشائعة</h2><p>اضغط على السؤال لعرض طريقة الإجابة المقترحة. جرّب أن تجيب بصوتك أولًا.</p></div>
+  <div class="tools"><button class="btn drill" type="button" id="randomQ">سؤال عشوائي للتدريب</button></div>
+  <div class="list" id="generalList"></div>
  </section>
+
  <section id="majors">
-  <div class="section-head"><div><h2>أسئلة التخصصات الجامعية والكليات التقنية</h2><p>اختر المجال المناسب لك. الإجابات نماذج تعليمية، وقد تختلف التفاصيل حسب البرنامج والجهة.</p></div></div>
-  <div class="toolbar"><input class="search" id="search" type="search" placeholder="ابحث عن تخصص أو سؤال..."><select class="filter" id="typeFilter"><option value="all">كل المجالات</option><option value="uni">تخصصات جامعية</option><option value="tech">كليات تقنية</option></select></div>
-  <div class="category-grid" id="categoryGrid"></div><div class="empty" id="empty">ما لقينا نتيجة مطابقة. جرّب كلمة ثانية.</div>
-  <p class="small">ملاحظة: هذه مكتبة بداية تضم مجالات شائعة، وليست قائمة شاملة بكل تخصصات الجامعات والكليات التقنية في المملكة. تحقّق من الخطة الدراسية ومتطلبات القبول من الموقع الرسمي للجهة التعليمية.</p>
+  <div class="head"><h2>أسئلة التخصصات الجامعية والكليات التقنية</h2><p>اختر المجال المناسب لك. الإجابات نماذج تعليمية، وقد تختلف التفاصيل حسب البرنامج والجهة.</p></div>
+  <div class="tools"><input class="search" id="search" type="search" placeholder="ابحث عن تخصص أو سؤال..." aria-label="بحث"><select class="filter" id="typeFilter" aria-label="نوع المجال"><option value="all">كل المجالات</option><option value="uni">تخصصات جامعية</option><option value="tech">كليات تقنية</option></select></div>
+  <div class="grid" id="categoryGrid"></div>
+  <div class="empty" id="empty">ما لقينا نتيجة مطابقة. جرّب كلمة ثانية.</div>
+  <p class="small">هذه مكتبة بداية لمجالات شائعة، وليست قائمة شاملة. تحقّق من الخطة الدراسية ومتطلبات القبول من الموقع الرسمي للجهة التعليمية.</p>
  </section>
 </main>
-<footer><div class="container"><b>مستعد — دليل المقابلات</b><p>استخدم الإجابات كنقطة بداية، وعدّلها لتطابق خبرتك ومعلوماتك الفعلية. لا توجد إجابة تضمن القبول.</p></div></footer>
+
+<button class="top" id="toTop" type="button" aria-label="رجوع للأعلى">↑</button>
+<footer><div class="wrap"><b style="font-family:var(--display);font-size:1.2rem">مستعد</b><p>استخدم الإجابات كنقطة بداية، وعدّلها لتطابق خبرتك ومعلوماتك الفعلية. لا توجد إجابة تضمن القبول.</p></div></footer>
+
 <script>
 const general = [
 ["عرّفنا بنفسك","أنا خريج/خريجة تخصص [اسم التخصص]، وخلال دراستي اكتسبت معرفة ومهارات في [أهم المهارات]. أطمح إلى بدء مسيرتي المهنية في بيئة تساعدني على تطوير مهاراتي وتطبيق ما تعلمته، وأحرص على التعلم والعمل بروح الفريق وتحمل المسؤولية."],
 ["لماذا تريد العمل معنا؟","أرغب في العمل لديكم لأن طبيعة الوظيفة تتناسب مع تخصصي ومهاراتي، وأرى أنها فرصة لتطبيق ما تعلمته واكتساب خبرة عملية. وقد اطلعت على نشاط الجهة، وأرغب في المساهمة في تحقيق أهداف الفريق."],
 ["لماذا نختارك لهذه الوظيفة؟","أعتقد أنني مناسب لهذه الوظيفة لأن لدي أساسًا علميًا في تخصصي، واستعدادًا للتعلم والتطور، وأحرص على الالتزام بالمواعيد وتحمل المسؤولية. كما أتقبل الملاحظات وأسعى إلى تحسين أدائي باستمرار."],
-["ما نقاط قوتك؟","من أبرز نقاط قوتي الالتزام والتنظيم وسرعة التعلم. أحرص على إنجاز المهام بدقة وترتيب الأولويات، وأتعاون مع الآخرين وأبحث عن حلول عملية عند مواجهة المشكلات."],
-["ما نقطة ضعفك؟","أحيانًا أقضي وقتًا أطول من اللازم في مراجعة عملي للتأكد من دقته، لكنني أعمل على تحسين ذلك من خلال تحديد وقت لكل مهمة وتحقيق التوازن بين الدقة وسرعة الإنجاز."],
+["ما نقاط قوتك؟","من أبرز نقاط قوتي الالتزام والتنظيم وسرعة التعلم. أحرص على إنجاز المهام بدقة وترتيب الأولويات، وأتعاون مع الآخرين وأبحث عن حلول عملية عند مواجهة المشكلات. (اذكر مثالًا واحدًا يثبت كل نقطة.)"],
+["ما نقطة ضعفك؟","أحيانًا أقضي وقتًا أطول من اللازم في مراجعة عملي للتأكد من دقته، لكنني أعمل على تحسين ذلك من خلال تحديد وقت لكل مهمة وتحقيق التوازن بين الدقة وسرعة الإنجاز. (هذه إجابة شائعة؛ الأفضل أن تختار ضعفًا حقيقيًا وبسيطًا وتذكر كيف تعالجه.)"],
 ["لماذا اخترت تخصصك؟","اخترت تخصصي لأنني مهتم بمجاله وأرغب في اكتساب معرفة ومهارات عملية فيه. وخلال دراستي تعرفت على جوانب مختلفة من التخصص، وأطمح إلى تطوير نفسي واستخدام ما تعلمته في سوق العمل."],
 ["ليس لديك خبرة عملية، لماذا نوظفك؟","صحيح أن خبرتي العملية ما زالت محدودة، لكن لدي أساسًا علميًا من دراستي واستعدادًا للتعلم والتدريب. وأنا مستعد لبذل الجهد وطلب التوجيه عند الحاجة والعمل على تطوير مهاراتي حتى أتمكن من أداء المهام المطلوبة بكفاءة."],
 ["كيف تتعامل مع ضغط العمل؟","أتعامل مع ضغط العمل بتنظيم المهام وتحديد الأولويات والمواعيد النهائية، ثم أقسّم العمل إلى خطوات واضحة. وإذا واجهت عائقًا قد يؤثر في التسليم، أتواصل مع المسؤول مبكرًا لبحث الحل المناسب."],
 ["كيف تتعامل مع زميل يختلف معك في الرأي؟","أستمع إلى وجهة نظره وأحاول فهم أسباب الاختلاف، ثم أناقش الموضوع بهدوء اعتمادًا على الحقائق ومصلحة العمل. وإذا لم نتفق، أبحث عن حل مناسب أو أرجع للمسؤول وفق إجراءات العمل."],
-["اذكر موقفًا واجهت فيه مشكلة وكيف حللتها","في أحد المشاريع الدراسية واجهنا صعوبة في تنظيم المهام والالتزام بالوقت. ساهمت في تقسيم العمل وتحديد مسؤولية كل شخص ومتابعة التقدم. ساعدنا ذلك على تنظيم الجهود وإنجاز المشروع بصورة أفضل. سأوضح تفاصيل موقف حقيقي مررت به عند المقابلة."],
+["اذكر موقفًا واجهت فيه مشكلة وكيف حللتها","مثال بصيغة STAR: في مشروع دراسي تأخر فريقنا لأن المهام لم تكن موزعة بوضوح (الموقف). كان عليّ المساعدة في إعادة تنظيم العمل (المهمة). اقترحت تقسيم المشروع وتحديد مسؤول لكل جزء واجتماع قصير للمتابعة كل يومين (الإجراء). سلّمنا في الموعد وتحسن التعاون بيننا (النتيجة). استبدل هذا بموقف حقيقي مررت به."],
 ["أين ترى نفسك بعد خمس سنوات؟","أطمح إلى أن أكون قد اكتسبت خبرة قوية في تخصصي، وطورت مهاراتي المهنية، وأصبحت قادرًا على تحمل مسؤوليات أكبر والمساهمة بفاعلية في نجاح الفريق والجهة التي أعمل معها."],
-["ما توقعاتك للراتب؟","أتطلع إلى راتب عادل يتناسب مع طبيعة الوظيفة ومسؤولياتها ومتطلبات السوق. وأنا منفتح على مناقشة العرض الكامل والمزايا المرتبطة بالوظيفة."],
+["ما توقعاتك للراتب؟","أتطلع إلى راتب عادل يتناسب مع طبيعة الوظيفة ومسؤولياتها ومتطلبات السوق. وأنا منفتح على مناقشة العرض الكامل والمزايا المرتبطة بالوظيفة. (اطلع قبل المقابلة على متوسط الرواتب لوظيفتك ومدينتك.)"],
 ["هل تفضل العمل الفردي أم الجماعي؟","أستطيع العمل بالطريقتين؛ فالعمل الفردي يساعدني على التركيز وتحمل مسؤولية المهمة، والعمل الجماعي يتيح تبادل الخبرات وتنسيق الجهود. وأختار الطريقة التي تناسب متطلبات العمل."],
 ["كيف تتعامل مع النقد أو الملاحظات؟","أتعامل مع الملاحظات باعتبارها فرصة للتعلم والتحسين. أستمع جيدًا، وأطلب التوضيح إذا احتجت إليه، ثم أطبق الملاحظات المناسبة وأتابع تطور أدائي."],
 ["لماذا تركت وظيفتك السابقة؟","أركز على التطور المهني واكتساب خبرات إضافية والاستفادة من مهاراتي في مسؤوليات تتناسب مع أهدافي. وأحرص على الحديث باحترام عن جهة عملي السابقة، مع توضيح السبب الحقيقي للمغادرة باختصار ومهنية."],
@@ -165,7 +233,7 @@ const data = [
 ["ما الفرق بين المتغير والثابت؟","المتغير قيمة يمكن تغييرها أثناء تنفيذ البرنامج، أما الثابت فتُعرّف قيمته لتبقى غير قابلة للتغيير وفق لغة البرمجة وطريقة تعريفه."],
 ["ما المقصود بالخوارزمية؟","خطوات محددة ومنتهية لحل مشكلة أو تنفيذ مهمة، ويُقيّم الحل من حيث الصحة والكفاءة والوضوح."],
 ["ما الفرق بين المصفوفة والقائمة المرتبطة؟","المصفوفة تخزّن العناصر عادةً في مواقع متجاورة وتتيح الوصول بالفهرس بكفاءة، بينما القائمة المرتبطة تتكون من عقد وروابط وتسهّل بعض عمليات الإدراج والحذف لكنها لا توفر وصولًا مباشرًا بالفهرس."],
-["ما معنى التعقيد الزمني Big O؟","طريقة لوصف نمو تكلفة تنفيذ الخوارزمية مع زيادة حجم المدخلات، مثل O(n) للنمو الخطي وO(n²) للتعشيق التربيعي المعتاد."],
+["ما معنى التعقيد الزمني Big O؟","طريقة لوصف نمو تكلفة تنفيذ الخوارزمية مع زيادة حجم المدخلات، مثل O(n) للنمو الخطي وO(n²) للنمو التربيعي."],
 ["ما الفرق بين Compiler وInterpreter؟","المترجم يحوّل البرنامج أو جزءًا منه إلى صيغة أخرى قبل التنفيذ غالبًا، والمفسّر ينفذ التعليمات عبر بيئة تشغيل؛ والتفاصيل تختلف بين اللغات والأنظمة وقد تجمع بعض البيئات الطريقتين."]
 ]},
 {n:"تقنية المعلومات والشبكات",t:"uni",d:"إدارة الأنظمة والشبكات والدعم التقني وأمن المعلومات.",q:[
@@ -198,7 +266,7 @@ const data = [
 ]},
 {n:"المحاسبة والمالية",t:"uni",d:"التقارير المالية والتكاليف والميزانيات والتحليل.",q:[
 ["ما المعادلة المحاسبية الأساسية؟","الأصول = الالتزامات + حقوق الملكية."],
-["ما الفرق بين قائمة الدخل والميزانية العمومية؟","قائمة الدخل تعرض الإيرادات والمصروفات والربح أو الخسارة خلال فترة، بينما قائمة المركز المالي تعرض الأصول والالتزامات وحقوق الملكية في تاريخ محدد."],
+["ما الفرق بين قائمة الدخل وقائمة المركز المالي؟","قائمة الدخل تعرض الإيرادات والمصروفات والربح أو الخسارة خلال فترة، بينما قائمة المركز المالي (الميزانية العمومية) تعرض الأصول والالتزامات وحقوق الملكية في تاريخ محدد."],
 ["ما الفرق بين الأساس النقدي وأساس الاستحقاق؟","في الأساس النقدي تسجل المعاملات عند قبض النقد أو دفعه، أما الاستحقاق فيسجل الإيرادات عند تحققها والمصروفات عند تكبدها وفق المعايير المعمول بها."],
 ["ما معنى الإهلاك؟","توزيع تكلفة الأصل القابل للإهلاك على عمره الإنتاجي المتوقع بطريقة منهجية، مع مراعاة القيمة المتبقية والسياسة المحاسبية."],
 ["كيف تراجع فرقًا في الحسابات؟","أطابق الأرصدة والمستندات، أتحقق من التوقيت والتصنيف والتكرار والإدخال، أوثق سبب الفرق، ثم أصححه وفق الصلاحيات والإجراءات."]
@@ -241,7 +309,7 @@ const data = [
 {n:"تقنية الكهرباء (كلية تقنية)",t:"tech",d:"التمديدات والقياس والصيانة والسلامة الكهربائية.",q:[
 ["ما أول إجراء قبل صيانة دائرة؟","اتباع إجراءات السلامة والعزل المعتمدة، وفصل مصادر الطاقة وتطبيق القفل ووضع بطاقة التحذير عند انطباقها، والتحقق من انعدام الجهد بأداة مناسبة بواسطة شخص مؤهل."],
 ["ما الفرق بين الفيوز والقاطع؟","كلاهما يحمي من زيادة التيار وفق تصنيفه؛ الفيوز ينصهر ويحتاج للاستبدال بعد عمله، والقاطع يمكن إعادة ضبطه بعد تحديد سبب الفصل ومعالجته."],
-["ما جهاز قياس الجهد؟","يستخدم الفولتميتر أو الملتيميتر المضبوط على الوظيفة والمدى الصحيحين، مع اختيار نقاط القياس وتوصيل المجسات وفق تعليمات الجهاز والسلامة."],
+["ما الجهاز المستخدم لقياس الجهد؟","الفولتميتر أو الملتيميتر؛ يُضبط على الوظيفة والمدى الصحيحين، مع اختيار نقاط القياس وتوصيل المجسات وفق تعليمات الجهاز والسلامة."],
 ["لماذا لا نزيد قيمة القاطع عشوائيًا؟","لأن القاطع يجب أن يتناسب مع سعة الأسلاك وتصميم الدائرة؛ زيادته دون حساب قد تمنع الحماية المناسبة وتسبب سخونة أو حريقًا."],
 ["ماذا تفعل إذا شممت رائحة احتراق؟","لا ألمس الأجزاء المكشوفة، وأبتعد عن الخطر، وأفصل الطاقة فقط إذا كان ذلك آمنًا ومسموحًا، وأبلغ المسؤول المختص وأتبع إجراءات الطوارئ."]
 ]},
@@ -260,22 +328,122 @@ const data = [
 ["كيف تتعامل مع معلومات سرية؟","أستخدم الأنظمة المصرح بها فقط، ولا أشارك البيانات إلا مع المخولين ولغرض العمل، وأتبع سياسة حفظ الملفات والتخلص منها."]
 ]}
 ];
-const generalList=document.getElementById('generalList');
-general.forEach((item,i)=>{const el=document.createElement('article');el.className='card general-card';el.innerHTML=`<h3>${i+1}. ${item[0]}</h3><details><summary>عرض طريقة الإجابة</summary><p>${item[1]}</p></details>`;generalList.appendChild(el)});
-const grid=document.getElementById('categoryGrid'),search=document.getElementById('search'),typeFilter=document.getElementById('typeFilter'),empty=document.getElementById('empty');
-function render(){
- const term=search.value.trim().toLowerCase(),type=typeFilter.value;grid.innerHTML='';let count=0;
- data.forEach((d,idx)=>{
-  const hay=(d.n+' '+d.d+' '+d.q.map(q=>q.join(' ')).join(' ')).toLowerCase();
-  if((type==='all'||d.t===type)&&(!term||hay.includes(term))){count++;
-   const card=document.createElement('article');card.className='card category';
-   const questions=d.q.map((q,i)=>`<details class="qa"><summary>${i+1}. ${q[0]}</summary><div class="answer"><b>الإجابة النموذجية:</b> ${q[1]}<span class="note">نصيحة: اشرح الفكرة بأسلوبك، واذكر مثالًا عمليًا إن أمكن.</span></div></details>`).join('');
-   card.innerHTML=`<span class="tag">${d.t==='uni'?'تخصص جامعي':'كلية تقنية'}</span><h3>${d.n}</h3><p>${d.d}</p><span class="small">${d.q.length} أسئلة مع إجابات</span><button class="btn open-btn" type="button" aria-expanded="false">عرض الأسئلة والإجابات</button><div class="questions" hidden>${questions}</div>`;
-   const btn=card.querySelector('button'),qs=card.querySelector('.questions');btn.addEventListener('click',()=>{const opening=qs.hidden;qs.hidden=!opening;btn.setAttribute('aria-expanded',String(opening));btn.textContent=opening?'إخفاء الأسئلة':'عرض الأسئلة والإجابات'});grid.appendChild(card);
-  }
- });empty.style.display=count?'none':'block';
+
+/* ---------- قسم التجهيز ---------- */
+const prep = [
+ {id:"before",name:"قبل المقابلة",type:"check",groups:[
+  ["قبل المقابلة بأسبوع",["اقرأ الوصف الوظيفي وحدد أهم 3 مهارات مطلوبة","ابحث عن الجهة: نشاطها وخدماتها وآخر أخبارها","راجع سيرتك الذاتية وتأكد أن كل معلومة فيها تستطيع شرحها","جهّز 3 مواقف حقيقية بصيغة STAR (مشكلة، عمل جماعي، إنجاز)","اطلع على متوسط الرواتب لوظيفتك ومدينتك"]],
+  ["قبل المقابلة بيوم",["تدرّب على الأسئلة الشائعة بصوت عالٍ أو مع صديق","جهّز سؤالين أو ثلاثة لتسألها للجنة","جهّز أوراقك: الهوية، نسخ السيرة، الشهادات، خطاب الدعوة","اعرف مكان المقابلة وطريقك ووقت الوصول المتوقع","جهّز ملابسك واكوِها، واشحن جوالك","نم مبكرًا"]],
+  ["إن كانت المقابلة عن بُعد",["اختبر الكاميرا والمايك والإنترنت قبلها بساعة","اختر مكانًا هادئًا وخلفية مرتبة وإضاءة أمامك","ادخل الرابط قبل الموعد بخمس دقائق","جهّز نسخة من سيرتك وورقة ملاحظات أمامك"]]
+ ]},
+ {id:"outfit",name:"اللبس والمظهر",type:"check",groups:[
+  ["القاعدة العامة",["الزم الرسمي والمرتب، فالأفضل أن تزيد في الرسمية على أن تقلّ","تأكد أن الملابس نظيفة ومكوية وبمقاسك","اسأل عن الزي المطلوب إن كانت الوظيفة ميدانية أو فنية"]],
+  ["للرجال",["ثوب أبيض نظيف مع شماغ أو غترة مرتبة، أو بدلة رسمية حسب الجهة","حذاء نظيف ولون هادئ","شعر ولحية مرتبان، وأظافر قصيرة","عطر خفيف غير نفّاذ"]],
+  ["للنساء",["لبس رسمي محتشم بألوان هادئة، وعباءة مرتبة حسب مكان المقابلة","مكياج وعطر خفيفان","حقيبة بسيطة تتسع لأوراقك فقط","حذاء مريح تمشي به براحة"]],
+  ["للمقابلة عن بُعد",["البس كاملًا وليس القميص فقط، فقد تحتاج للوقوف","تجنب الألوان اللامعة والأنماط المزدحمة أمام الكاميرا"]]
+ ]},
+ {id:"arrive",name:"الوصول والدخول",type:"check",groups:[
+  ["الوصول",["اخرج مبكرًا واحسب الزحام ومكان الموقف","صِل قبل الموعد بنحو 15 دقيقة، لا أبكر بكثير ولا متأخرًا","إن تأخرت بسبب ظرف طارئ، اتصل وأبلغهم فورًا"]],
+  ["عند الدخول",["أغلق الجوال أو اجعله صامتًا","عامل الاستقبال والموظفين باحترام، فقد يُسألون عن انطباعهم","سلّم بتحية الإسلام وصافح إذا بادروا بذلك، وأجب بهدوء","اجلس بعد أن يُشار إليك، وبظهر مستقيم"]],
+  ["أثناء الحديث",["انظر إلى من يسألك وابتسم بشكل طبيعي","لا تقاطع، واستمع للسؤال كاملًا قبل الإجابة","اجعل الإجابة بين دقيقة ودقيقتين","اختم بشكر اللجنة وتأكيد اهتمامك بالوظيفة"]]
+ ]},
+ {id:"mistakes",name:"أخطاء شائعة",type:"pairs",pairs:[
+  ["التأخر أو الوصول دون معرفة المكان","اعرف الطريق قبل يوم، وصِل قبل الموعد بربع ساعة"],
+  ["حفظ الإجابات حرفيًا","احفظ الأفكار الرئيسة فقط، وتكلم بأسلوبك"],
+  ["إجابات عامة مثل «أنا مجتهد» دون دليل","أضف موقفًا حقيقيًا يثبت كل صفة"],
+  ["انتقاد الجهة أو المدير السابق","تحدث عن ما تعلمته وما تطمح إليه"],
+  ["المبالغة أو الكذب في السيرة","كن صادقًا، فالمعلومة قد تُتحقق منها بسهولة"],
+  ["إجابات طويلة تتشعب","قدّم الخلاصة أولًا ثم التفصيل في دقيقة أو دقيقتين"],
+  ["أن تكون أول أسئلتك عن الراتب والإجازات","اسأل عن الدور والمهام أولًا، وناقش الراتب عندما يُفتح الموضوع"],
+  ["الإجابة بـ «لا أسئلة عندي»","جهّز سؤالين عن الفريق أو المهام أو التطوير"],
+  ["استخدام الجوال أو اللهجة المتساهلة جدًا","جوالك صامت، ولغة مهذبة واضحة"],
+  ["الصمت أو الارتباك عند سؤال لا تعرفه","اعترف بحدود معرفتك وبيّن كيف ستتعلمه"]
+ ]},
+ {id:"surprise",name:"أسئلة غير متوقعة",type:"surprise"}
+];
+const total = prep.filter(p=>p.type==="check").reduce((s,p)=>s+p.groups.reduce((a,g)=>a+g[1].length,0),0);
+const $ = id => document.getElementById(id);
+$('n1').textContent = general.length; $('n2').textContent = data.length;
+$('n3').textContent = data.reduce((s,d)=>s+d.q.length,0); $('n4').textContent = total;
+
+let active = 'before';
+function renderTabs(){
+  $('tabs').innerHTML = prep.map(p=>`<button class="tab" role="tab" id="tab-${p.id}" aria-selected="${p.id===active}" aria-controls="panel" data-id="${p.id}" type="button">${p.name}</button>`).join('');
+  $('tabs').querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.id;renderTabs();renderPanel()}));
+  $('panel').setAttribute('aria-labelledby','tab-'+active);
 }
-search.addEventListener('input',render);typeFilter.addEventListener('change',render);render();
+function renderPanel(){
+  const p = prep.find(x=>x.id===active), el = $('panel');
+  if(p.type==='check'){
+    el.innerHTML = '<div class="groups">'+p.groups.map(g=>`<div class="group"><h3>${g[0]}</h3><ul>${g[1].map(t=>`<li>${t}</li>`).join('')}</ul></div>`).join('')+'</div>';
+  } else if(p.type==='pairs'){
+    el.innerHTML = '<div class="pairs"><div class="pair"><div class="no">بدل هذا</div><div class="ok"><b>افعل هذا</b></div></div>'+p.pairs.map(x=>`<div class="pair"><div class="no">${x[0]}</div><div class="ok">${x[1]}</div></div>`).join('')+'</div>';
+  } else {
+    el.innerHTML = `<div class="steps"><div><b>1. توقف لحظة</b><p>خذ نفسًا وقل: «سؤال جيد، دقيقة أفكر». الصمت القصير مقبول.</p></div><div><b>2. أعد صياغة السؤال</b><p>تأكد أنك فهمته، وكسب وقتًا للتفكير.</p></div><div><b>3. رتّب الجواب</b><p>اختر نقطتين أو ثلاثًا فقط ولا تتشعب.</p></div><div><b>4. اربطه بالوظيفة</b><p>اختم بما يخدم صورتك المهنية.</p></div></div>
+    <div class="ex"><b>«لو كنت حيوانًا فأي حيوان تكون؟»</b><p>اختر أي صفة مهنية بصدق: «النحلة، لأنها منظمة وتعمل بروح الفريق». الجواب ليس مهمًا بقدر تبريرك له.</p></div>
+    <div class="ex"><b>«كم محطة وقود في مدينتك؟» (سؤال تقدير)</b><p>اللجنة تقيس طريقة تفكيرك لا الرقم. قسّم المشكلة: عدد السكان، نسبة من يملك سيارة، ومتوسط ما تخدمه المحطة، ثم احسب بصوت مسموع.</p></div>
+    <div class="ex"><b>«ما أكبر خطأ ارتكبته؟»</b><p>اختر خطأً حقيقيًا غير كارثي، واذكر ما تعلمته وكيف تغيّر سلوكك بعده.</p></div>
+    <div class="ex"><b>سؤال لا تعرف جوابه</b><p>لا تخمّن بثقة. قل ما تعرفه، ثم: «لا أعرف هذا بالتحديد، لكن سأتحقق منه بهذه الطريقة...».</p></div>
+    <div class="phrases"><b>جمل تنقذك:</b><ul><li>«سؤال جيد، اسمحوا لي أفكر لحظة.»</li><li>«هل تقصدون ... أم ...؟»</li><li>«ما مررت بموقف مماثل، لكن لو حصل سأتصرف هكذا...»</li><li>«لا أعرف الإجابة الدقيقة، وسأرجع لمصدر موثوق وأعطيكم الجواب.»</li></ul></div>`;
+  }
+}
+renderTabs(); renderPanel();
+
+/* ---------- الأسئلة العامة ---------- */
+const generalList = $('generalList');
+general.forEach((item,i)=>{
+  const el = document.createElement('article'); el.className='card gen'; el.id='g'+i;
+  el.innerHTML = `<h3>${i+1}. ${item[0]}</h3><details><summary>عرض طريقة الإجابة</summary><p>${item[1]}</p></details>`;
+  generalList.appendChild(el);
+});
+$('randomQ').addEventListener('click',()=>{
+  generalList.querySelectorAll('details').forEach(d=>d.open=false);
+  const i = Math.floor(Math.random()*general.length), el = $('g'+i);
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+  el.style.outline='3px solid var(--saffron)'; setTimeout(()=>el.style.outline='',1800);
+});
+
+/* ---------- التخصصات ---------- */
+const grid=$('categoryGrid'), search=$('search'), typeFilter=$('typeFilter'), empty=$('empty');
+const esc = s => s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const openIds = new Set();
+function hl(text,term){
+  const s = esc(text); if(!term) return s;
+  const i = s.toLowerCase().indexOf(esc(term).toLowerCase());
+  return i<0 ? s : s.slice(0,i)+'<mark>'+s.slice(i,i+esc(term).length)+'</mark>'+s.slice(i+esc(term).length);
+}
+function render(){
+  const term = search.value.trim(), lower = term.toLowerCase(), type = typeFilter.value;
+  grid.innerHTML=''; let count=0;
+  data.forEach((d,idx)=>{
+    const hay = (d.n+' '+d.d+' '+d.q.map(q=>q.join(' ')).join(' ')).toLowerCase();
+    if((type==='all'||d.t===type)&&(!lower||hay.includes(lower))){
+      count++;
+      const isOpen = openIds.has(idx) || !!lower;
+      const card = document.createElement('article'); card.className='card cat';
+      const qs = d.q.map((q,i)=>{
+        const match = lower && (q[0]+' '+q[1]).toLowerCase().includes(lower);
+        return `<details class="qa" ${match?'open':''}><summary>${i+1}. ${hl(q[0],term)}</summary><div class="answer"><b>الإجابة النموذجية:</b> ${hl(q[1],term)}<span class="tipline">نصيحة: اشرح الفكرة بأسلوبك، واذكر مثالًا عمليًا إن أمكن.</span></div></details>`;
+      }).join('');
+      card.innerHTML = `<span class="tag ${d.t}">${d.t==='uni'?'تخصص جامعي':'كلية تقنية'}</span><h3>${d.n}</h3><p>${d.d}</p><span class="small">${d.q.length} أسئلة مع إجابات</span><button class="btn open" type="button" aria-expanded="${isOpen}" aria-controls="qs${idx}">${isOpen?'إخفاء الأسئلة':'عرض الأسئلة والإجابات'}</button><div class="qs" id="qs${idx}" ${isOpen?'':'hidden'}>${qs}</div>`;
+      const btn = card.querySelector('button'), box = card.querySelector('.qs');
+      btn.addEventListener('click',()=>{
+        const opening = box.hidden; box.hidden = !opening;
+        opening?openIds.add(idx):openIds.delete(idx);
+        btn.setAttribute('aria-expanded',String(opening));
+        btn.textContent = opening?'إخفاء الأسئلة':'عرض الأسئلة والإجابات';
+      });
+      grid.appendChild(card);
+    }
+  });
+  empty.style.display = count?'none':'block';
+}
+search.addEventListener('input',render); typeFilter.addEventListener('change',render); render();
+
+/* ---------- رجوع للأعلى ---------- */
+const topBtn = $('toTop');
+addEventListener('scroll',()=>{topBtn.style.display = scrollY>700?'block':'none'},{passive:true});
+topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 </script>
 </body>
 </html>
