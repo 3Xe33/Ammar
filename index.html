@@ -3,447 +3,253 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="دليل الاستعداد للمقابلات الوظيفية: اللبس والوصول والأخطاء الشائعة والأسئلة غير المتوقعة، وأسئلة التخصصات الجامعية والكليات التقنية في السعودية.">
+<meta name="description" content="دليل الاستعداد للمقابلات الوظيفية: التجهيز، أسئلة المقابلات، وأسئلة التخصصات مع تحليل وإجابات نموذجية.">
 <meta property="og:title" content="مستعد | دليل المقابلات الوظيفية">
-<meta property="og:description" content="جهّز نفسك للمقابلة: قائمة تجهيز، أسئلة شائعة، وأسئلة تخصصات مع إجابات نموذجية.">
 <meta name="theme-color" content="#0e4d45">
 <title>مستعد | دليل المقابلات الوظيفية</title>
 <style>
-:root{
-  --bg:#f1f3ee; --paper:#fbfbf8; --ink:#14211e; --muted:#566660; --line:#d6dcd3;
-  --pine:#0e4d45; --pine2:#0a3832; --saffron:#e3a21a; --mint:#dfeae3; --warn:#9c3b2e; --warnbg:#f6e6e1;
-  --shadow:0 1px 0 rgba(20,33,30,.05);
-  --display:Tahoma,Arial,sans-serif;
-  --text:Tahoma,Arial,sans-serif;
-}
-:root:not([data-theme="light"]){}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0e1815;--paper:#16231f;--ink:#e8eee9;--muted:#a3b3ac;--line:#2a3b36;--mint:#1c2f2a;--pine:#5fb8a6;--pine2:#0a3832;--warn:#f0a395;--warnbg:#3a2420}
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);line-height:1.9;font-size:1rem;
-  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-.wrap{width:min(1080px,92%);margin:auto}
-a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.35;margin:0}
-:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
-
-/* top bar */
-.bar{position:sticky;top:0;z-index:20;background:var(--pine2);color:#fff;border-bottom:3px solid var(--saffron)}
-.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px}
-.logo{font-family:var(--display);font-size:1.5rem;font-weight:700;text-decoration:none}
-.trainee{text-align:center;line-height:1.5;font-weight:600;font-size:.92rem;flex:none;padding:4px 0}
-.trainee .tid{font-weight:400;font-size:.82rem;color:#d9e6e1}
-.bar nav{display:flex;gap:4px;overflow-x:auto;min-width:0}
-.bar nav a{padding:6px 12px;border-radius:8px;text-decoration:none;font-size:.92rem;color:#d9e6e1;white-space:nowrap}
-.bar nav a:hover{background:#ffffff1a;color:#fff}
-
-/* hero */
-.hero{background:var(--pine);color:#fff;position:relative;overflow:hidden;
-  background-image:
-   linear-gradient(45deg,transparent 46%,#ffffff0d 47%,#ffffff0d 53%,transparent 54%),
-   linear-gradient(-45deg,transparent 46%,#ffffff0d 47%,#ffffff0d 53%,transparent 54%);
-  background-size:56px 56px}
-.hero .wrap{padding:64px 0 56px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.25;color:#fff}
-.hero p{color:#cfe0da;max-width:34em;margin:18px 0 26px;font-size:1.05rem}
-.btn{display:inline-block;border:0;border-radius:6px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
-.btn-main{background:var(--saffron);color:#2b1d00}
-.btn-main:hover{background:#f0b232}
-.btn-line{border:1.5px solid #ffffff90;color:#fff;margin-inline-start:8px}
-.btn-line:hover{background:#ffffff1a}
-.ticket{background:var(--paper);color:var(--ink);border-radius:10px;padding:22px 22px 18px;position:relative;box-shadow:0 14px 30px #0006}
-.ticket::before,.ticket::after{content:"";position:absolute;top:58px;width:22px;height:22px;border-radius:50%;background:var(--pine)}
-.ticket::before{right:-11px}.ticket::after{left:-11px}
-.ticket h2{font-size:1.1rem;color:var(--pine);margin-bottom:22px}
-.ticket ul{list-style:none;margin:0;padding:14px 0 0;border-top:2px dashed var(--line)}
-.ticket li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;font-size:.95rem}
-.ticket li b{font-family:var(--display);font-size:1.15rem;color:var(--pine)}
-
-main{padding-bottom:60px}
-section{padding-top:56px}
-.head{margin-bottom:22px;max-width:44em}
-.head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--pine)}
-.head p{margin:6px 0 0;color:var(--muted)}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
-
-/* method */
-.method{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;background:var(--paper);overflow:hidden}
-.method div{padding:18px;border-inline-start:1px solid var(--line)}
-.method div:first-child{border-inline-start:0}
-.method b{display:block;font-family:var(--display);color:var(--pine);font-size:1.1rem}
-.method p{margin:4px 0 0;color:var(--muted);font-size:.93rem}
-.note{margin-top:14px;padding:12px 16px;background:var(--mint);border-inline-start:5px solid var(--saffron);border-radius:6px}
-
-/* prep */
-.prep{overflow:hidden}
-.tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);background:var(--mint)}
-.tab{flex:1 0 auto;padding:12px 18px;border:0;background:none;font:inherit;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
-.tab[aria-selected="true"]{color:var(--pine);background:var(--paper);border-bottom-color:var(--saffron)}
-.panel{padding:22px 20px 26px}
-.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
-.group h3{font-size:1.05rem;color:var(--pine);margin-bottom:8px}
-.group ul{margin:0;padding-inline-start:20px}
-.group li{padding:4px 0}
-.group li::marker{color:var(--saffron)}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
-.pair:first-child{border-top:0}
-.pair div{padding:12px 14px}
-.pair .no{background:var(--warnbg);color:var(--warn);font-weight:600}
-.pair .ok{background:var(--paper)}
-.pairs{border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
-.steps div{border:1px solid var(--line);border-radius:8px;padding:14px;background:var(--bg)}
-.steps b{font-family:var(--display);color:var(--pine);display:block}
-.steps p{margin:2px 0 0;font-size:.92rem;color:var(--muted)}
-.ex{padding:12px 0;border-top:1px solid var(--line)}
-.ex b{display:block;color:var(--pine)}
-.ex p{margin:2px 0 0;color:var(--muted)}
-.phrases{margin-top:16px;padding:14px 16px;background:var(--mint);border-radius:8px}
-.phrases ul{margin:6px 0 0;padding-inline-start:20px}
-
-/* questions */
+:root{--bg:#f1f3ee;--paper:#fbfbf8;--ink:#14211e;--muted:#566660;--line:#d6dcd3;--pine:#0e4d45;--brand:#0e4d45;--brand2:#0a3832;--saffron:#e3a21a;--mint:#dfeae3;--warn:#9c3b2e;--warnbg:#f6e6e1;--f:Tahoma,Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1815;--paper:#16231f;--ink:#e8eee9;--muted:#a3b3ac;--line:#2a3b36;--mint:#1c2f2a;--pine:#5fb8a6;--warn:#f0a395;--warnbg:#3a2420}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);line-height:1.9;padding-top:env(safe-area-inset-top,0)}
+a{color:inherit}h1,h2,h3{margin:0;line-height:1.35}
+.wrap{width:min(1060px,92%);margin:auto}.page{padding:34px 0 60px}
+.bar{position:sticky;top:0;z-index:20;background:var(--brand2);color:#fff;border-bottom:3px solid var(--saffron)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:700;text-decoration:none}
+.bar nav{display:flex;gap:4px;overflow-x:auto}
+.bar nav a{padding:6px 12px;border-radius:8px;text-decoration:none;font-size:.93rem;color:#d9e6e1;white-space:nowrap}
+.bar nav a:hover,.bar nav a.on{background:#ffffff22;color:#fff}
+.hero{background:var(--brand);color:#fff;background-image:linear-gradient(45deg,transparent 46%,#ffffff0d 47%,#ffffff0d 53%,transparent 54%),linear-gradient(-45deg,transparent 46%,#ffffff0d 47%,#ffffff0d 53%,transparent 54%);background-size:56px 56px}
+.hero .wrap{padding:56px 0;display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem)}.hero p{color:#cfe0da;margin:16px 0 24px;font-size:1.05rem}
+.btn{display:inline-block;border:0;border-radius:6px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.btn.main{background:var(--saffron);color:#2b1d00}.btn.dark{background:var(--brand);color:#fff}
+.btn.line{background:transparent;border:1.5px solid var(--pine);color:var(--pine)}
+.btn.del{background:var(--warnbg);color:var(--warn)}.btn.sm{padding:4px 12px;font-size:.85rem}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.ticket{background:var(--paper);color:var(--ink);border-radius:10px;padding:20px;box-shadow:0 14px 30px #0006}
+.ticket h2{font-size:1.1rem;color:var(--pine);margin-bottom:12px;padding-bottom:12px;border-bottom:2px dashed var(--line)}
+.ticket li{display:flex;justify-content:space-between;padding:2px 0;list-style:none}.ticket ul{margin:0;padding:0}.ticket b{color:var(--pine);font-size:1.15rem}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px}
+a.card{padding:20px;text-decoration:none;display:block}a.card:hover{border-color:var(--pine)}
+a.card h3{color:var(--pine);margin-bottom:6px}a.card p{margin:0;color:var(--muted)}
+.head{margin-bottom:18px}.head h2{font-size:clamp(1.5rem,3.4vw,2rem);color:var(--pine)}.head p{margin:4px 0 0;color:var(--muted)}
+.note{padding:12px 16px;background:var(--mint);border-inline-start:5px solid var(--saffron);border-radius:6px;margin-bottom:16px}
 .tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-.search,.filter{border:1px solid var(--line);border-radius:8px;padding:11px 14px;font:inherit;background:var(--paper);color:var(--ink)}
-.search{flex:1;min-width:200px}
-.search::placeholder{color:#6b7a74}
-.drill{background:var(--pine);color:#fff;border:0}
-.drill:hover{background:var(--pine2)}
-.list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.gen{padding:16px 18px}
-.gen h3{font-size:1.05rem;margin-bottom:6px}
-details{border-top:1px solid var(--line);padding:8px 0}
-summary{cursor:pointer;font-weight:600}
-summary:hover{color:var(--pine)}
-details p,.answer{margin:6px 0 0;color:var(--muted)}
-.answer b{color:var(--pine)}
-.answer .tipline{display:block;font-size:.88rem;margin-top:4px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
-.cat{padding:18px}
-.tag{display:inline-block;font-size:.78rem;font-weight:600;padding:1px 10px;border-radius:5px}
-.tag.uni{background:var(--mint);color:var(--pine)}
-.tag.tech{background:#f6e7c1;color:#6b4a00}
-.cat h3{margin:8px 0 2px;font-size:1.1rem}
-.cat p{margin:0 0 8px;color:var(--muted);font-size:.92rem}
-.open{width:100%;margin-top:8px;background:transparent;color:var(--pine);border:1.5px solid var(--pine)}
-.open:hover{background:var(--mint)}
-.qs{margin-top:12px}
-.qs[hidden]{display:none}
-.qa{padding:9px 0}
-mark{background:#f6e7c1;color:inherit;border-radius:3px}
-.empty{display:none;padding:22px;text-align:center;color:var(--muted)}
-.small{font-size:.88rem;color:var(--muted);margin-top:14px}
-.top{position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:0;background:var(--pine);color:#fff;font-size:1.2rem;cursor:pointer;display:none;box-shadow:0 4px 12px #0004}
-footer{background:var(--pine2);color:#d9e6e1;padding:26px 0;border-top:3px solid var(--saffron)}
-footer p{margin:4px 0 0;font-size:.9rem}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.method,.steps{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr}.method div:nth-child(3){border-inline-start:0}.method div:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:560px){.list,.grid,.method,.steps,.pair{grid-template-columns:1fr}.method div{border-inline-start:0;border-top:1px solid var(--line)}.method div:first-child{border-top:0}.bar .wrap{flex-direction:column;align-items:center;padding:6px 0;gap:2px}.hero .wrap{padding:40px 0}}
-@media print{.bar,.hero .btn,.top,.tools,.open{display:none}.qs[hidden]{display:block}body{background:#fff}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+input,select,textarea{border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit;background:var(--paper);color:var(--ink);width:100%}
+.tools input{flex:1;min-width:200px;width:auto}.tools select{width:auto}
+.qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.qbtn{display:flex;gap:12px;align-items:center;text-align:start;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;color:var(--ink);cursor:pointer}
+.qbtn:hover{border-color:var(--pine)}.qbtn b{background:var(--mint);color:var(--pine);min-width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cat{padding:16px;text-align:start;font:inherit;color:var(--ink);cursor:pointer;display:block;width:100%}
+.cat:hover{border-color:var(--pine)}.cat h3{margin:8px 0 2px;font-size:1.05rem}.cat p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;padding:1px 10px;border-radius:5px}.tag.uni{background:var(--mint);color:var(--pine)}.tag.tech{background:#f6e7c1;color:#6b4a00}
+.small{font-size:.88rem;color:var(--muted)}.muted{color:var(--muted)}
+.tabs{display:flex;overflow-x:auto;background:var(--mint);border-bottom:1px solid var(--line)}
+.tab{flex:1 0 auto;padding:12px 16px;border:0;background:none;font:inherit;font-weight:700;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--pine);background:var(--paper);border-bottom-color:var(--saffron)}
+.panel{padding:20px}.pimg{display:block;width:100%;max-height:190px;object-fit:contain;border-radius:8px;margin-bottom:18px;background:var(--mint)}
+.group h3{font-size:1.05rem;color:var(--pine);margin-bottom:6px}.group ul{margin:0;padding-inline-start:20px}.group li{padding:3px 0}.group li::marker{color:var(--saffron)}
+.pairs{border:1px solid var(--line);border-radius:8px;overflow:hidden}.pair{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.pair:first-child{border-top:0}.pair div{padding:10px 12px}
+.pair .no{background:var(--warnbg);color:var(--warn);font-weight:700}
+.meter{height:8px;background:var(--mint);border-radius:6px;overflow:hidden;margin:4px 0 6px}.meter i{display:block;height:100%;background:var(--saffron)}
+.stepbox{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:12px;min-height:150px}.stepbox h3{color:var(--pine);margin-bottom:8px;font-size:1.2rem}.stepbox ul{margin:0;padding-inline-start:20px}.stepbox li{padding:4px 0}.stepbox li::marker{color:var(--saffron)}
+.empty{padding:20px;text-align:center;color:var(--muted)}
+.mb{position:fixed;inset:0;background:#000a;z-index:50;display:grid;place-items:center;padding:14px}
+.modal{background:var(--paper);color:var(--ink);border-radius:12px;width:min(640px,100%);max-height:92vh;overflow:auto;padding:18px 20px}
+.mh{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted);font-size:.9rem;margin-bottom:8px}
+.x{border:0;background:var(--mint);color:var(--ink);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem}
+.modal h3{font-size:1.25rem;color:var(--pine);margin:6px 0 12px}
+.sec{background:var(--mint);border-radius:8px;padding:10px 14px;margin:10px 0}.sec b{color:var(--pine)}.sec p{margin:4px 0 0}
+.sec.best{background:var(--paper);border:2px solid var(--saffron)}
+.mf{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.fm label{display:block;margin:10px 0 0;font-weight:700;font-size:.92rem}.fm label>*{margin-top:4px;font-weight:400}
+.login{max-width:420px;margin:auto;padding:24px}.login label{display:block;margin:12px 0;font-weight:700}.login label input{margin-top:4px}.err{color:var(--warn);min-height:1.6em}
+.rows{margin-top:12px}.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.acts{display:flex;gap:6px;flex-shrink:0}.bar2{display:flex;gap:8px;flex-wrap:wrap}
+footer{background:var(--brand2);color:#d9e6e1;padding:22px 0;border-top:3px solid var(--saffron);font-size:.9rem}footer a{color:#fff}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.cards3,.grid{grid-template-columns:1fr 1fr}.qlist{grid-template-columns:1fr}}
+@media(max-width:540px){.cards3,.grid,.pair{grid-template-columns:1fr}.row{flex-direction:column;align-items:flex-start}.mf .btn{flex:1}}
 </style>
 </head>
 <body>
-<div class="bar"><div class="wrap">
-  <a class="logo" href="#top">مستعد</a>
-  <div class="trainee"><div>عمل المتدرب : عمار ياسر الفهيد</div><div class="tid">رقم المتدرب : <bdi>445214610</bdi></div></div>
-  <nav aria-label="أقسام الصفحة"><a href="#method">طريقة الإجابة</a><a href="#prep">جهّز نفسك</a><a href="#general">أسئلة المقابلة</a><a href="#majors">أسئلة التخصصات</a></nav>
-</div></div>
-
-<header class="hero" id="top"><div class="wrap">
-  <div>
-    <h1>ادخل المقابلة وأنت مستعد.</h1>
-    <p>من اللبس والوصول إلى الأسئلة الصعبة: تجهّز بخطوات واضحة، تدرّب على الأسئلة الشائعة، وراجع أسئلة تخصصك مع إجابات نموذجية.</p>
-    <a class="btn btn-main" href="#prep">ابدأ التجهيز</a><a class="btn btn-line" href="#majors">تصفّح التخصصات</a>
-  </div>
-  <aside class="ticket" aria-label="محتوى الدليل">
-    <h2>بطاقة الدخول</h2>
-    <ul>
-      <li><span>أسئلة مقابلات عامة</span><b id="n1">20</b></li>
-      <li><span>مجالًا جامعيًا وتقنيًا</span><b id="n2">14</b></li>
-      <li><span>سؤال تخصص بإجابة نموذجية</span><b id="n3">70</b></li>
-      <li><span>بنود في قائمة التجهيز</span><b id="n4">0</b></li>
-    </ul>
-  </aside>
-</div></header>
-
-<main class="wrap">
- <section id="method">
-  <div class="head"><h2>أفضل طريقة للإجابة</h2><p>لا تحفظ النص حرفيًا؛ افهم الفكرة وطبّقها على تجربتك الحقيقية.</p></div>
-  <div class="method">
-    <div><b>افهم السؤال</b><p>حدد المطلوب: تعريف بنفسك، موقف سابق، مهارة، أو معرفة فنية.</p></div>
-    <div><b>أجب مباشرة</b><p>ابدأ بالخلاصة، ثم أضف مثالًا واضحًا بدل الكلام العام.</p></div>
-    <div><b>استخدم STAR</b><p>الموقف Situation، المهمة Task، الإجراء Action، النتيجة Result.</p></div>
-    <div><b>اربطها بالوظيفة</b><p>اختم بما تعلمته وكيف ستفيد به فريق العمل.</p></div>
-  </div>
-  <div class="note"><b>مثال سريع على STAR:</b> «في مشروع جامعي تأخر تسليم جزء من العمل (الموقف)، وكان عليّ تنسيق المهام (المهمة)، فقسّمت العمل وحددت مواعيد متابعة (الإجراء)، وأنجزنا المشروع في الموعد (النتيجة)». استخدم مثالًا حقيقيًا لك ولا تدّعِ إنجازًا لم يحدث.</div>
- </section>
-
- <section id="prep">
-  <div class="head"><h2>جهّز نفسك للمقابلة</h2><p>راجع هذه البنود قبل المقابلة؛ فهي تبدأ فعليًا قبل أن تجلس على الكرسي.</p></div>
-  <div class="card prep">
-   <div class="tabs" role="tablist" id="tabs"></div>
-   <div class="panel" id="panel" role="tabpanel" tabindex="0"></div>
-  </div>
- </section>
-
- <section id="general">
-  <div class="head"><h2>أسئلة المقابلة الوظيفية الشائعة</h2><p>اضغط على السؤال لعرض طريقة الإجابة المقترحة. جرّب أن تجيب بصوتك أولًا.</p></div>
-  <div class="tools"><button class="btn drill" type="button" id="randomQ">سؤال عشوائي للتدريب</button></div>
-  <div class="list" id="generalList"></div>
- </section>
-
- <section id="majors">
-  <div class="head"><h2>أسئلة التخصصات الجامعية والكليات التقنية</h2><p>اختر المجال المناسب لك. الإجابات نماذج تعليمية، وقد تختلف التفاصيل حسب البرنامج والجهة.</p></div>
-  <div class="tools"><input class="search" id="search" type="search" placeholder="ابحث عن تخصص أو سؤال..." aria-label="بحث"><select class="filter" id="typeFilter" aria-label="نوع المجال"><option value="all">كل المجالات</option><option value="uni">تخصصات جامعية</option><option value="tech">كليات تقنية</option></select></div>
-  <div class="grid" id="categoryGrid"></div>
-  <div class="empty" id="empty">ما لقينا نتيجة مطابقة. جرّب كلمة ثانية.</div>
-  <p class="small">هذه مكتبة بداية لمجالات شائعة، وليست قائمة شاملة. تحقّق من الخطة الدراسية ومتطلبات القبول من الموقع الرسمي للجهة التعليمية.</p>
- </section>
-</main>
-
-<button class="top" id="toTop" type="button" aria-label="رجوع للأعلى">↑</button>
-<footer><div class="wrap"><b style="font-family:var(--display);font-size:1.2rem">مستعد</b><p>استخدم الإجابات كنقطة بداية، وعدّلها لتطابق خبرتك ومعلوماتك الفعلية. لا توجد إجابة تضمن القبول.</p></div></footer>
-
+<div class="bar"><div class="wrap"><a class="logo" href="#/">مستعد</a>
+<nav aria-label="التنقل"><a data-r="home" href="#/">الرئيسية</a><a data-r="prep" href="#/prep">جهّز نفسك</a><a data-r="interview" href="#/interview">أسئلة المقابلة</a><a data-r="majors" href="#/majors">التخصصات</a></nav></div></div>
+<main id="app"></main>
+<footer><div class="wrap"><b>مستعد — دليل أساليب ومقابلات القبول الوظيفي</b> · الإجابات نماذج تعليمية، عدّلها لتناسب خبرتك. · <a href="#/admin">لوحة الإدارة</a></div></footer>
+<noscript>يتطلب الموقع تفعيل JavaScript.</noscript>
 <script>
-const general = [
-["عرّفنا بنفسك","أنا خريج/خريجة تخصص [اسم التخصص]، وخلال دراستي اكتسبت معرفة ومهارات في [أهم المهارات]. أطمح إلى بدء مسيرتي المهنية في بيئة تساعدني على تطوير مهاراتي وتطبيق ما تعلمته، وأحرص على التعلم والعمل بروح الفريق وتحمل المسؤولية."],
-["لماذا تريد العمل معنا؟","أرغب في العمل لديكم لأن طبيعة الوظيفة تتناسب مع تخصصي ومهاراتي، وأرى أنها فرصة لتطبيق ما تعلمته واكتساب خبرة عملية. وقد اطلعت على نشاط الجهة، وأرغب في المساهمة في تحقيق أهداف الفريق."],
-["لماذا نختارك لهذه الوظيفة؟","أعتقد أنني مناسب لهذه الوظيفة لأن لدي أساسًا علميًا في تخصصي، واستعدادًا للتعلم والتطور، وأحرص على الالتزام بالمواعيد وتحمل المسؤولية. كما أتقبل الملاحظات وأسعى إلى تحسين أدائي باستمرار."],
-["ما نقاط قوتك؟","من أبرز نقاط قوتي الالتزام والتنظيم وسرعة التعلم. أحرص على إنجاز المهام بدقة وترتيب الأولويات، وأتعاون مع الآخرين وأبحث عن حلول عملية عند مواجهة المشكلات. (اذكر مثالًا واحدًا يثبت كل نقطة.)"],
-["ما نقطة ضعفك؟","أحيانًا أقضي وقتًا أطول من اللازم في مراجعة عملي للتأكد من دقته، لكنني أعمل على تحسين ذلك من خلال تحديد وقت لكل مهمة وتحقيق التوازن بين الدقة وسرعة الإنجاز. (هذه إجابة شائعة؛ الأفضل أن تختار ضعفًا حقيقيًا وبسيطًا وتذكر كيف تعالجه.)"],
-["لماذا اخترت تخصصك؟","اخترت تخصصي لأنني مهتم بمجاله وأرغب في اكتساب معرفة ومهارات عملية فيه. وخلال دراستي تعرفت على جوانب مختلفة من التخصص، وأطمح إلى تطوير نفسي واستخدام ما تعلمته في سوق العمل."],
-["ليس لديك خبرة عملية، لماذا نوظفك؟","صحيح أن خبرتي العملية ما زالت محدودة، لكن لدي أساسًا علميًا من دراستي واستعدادًا للتعلم والتدريب. وأنا مستعد لبذل الجهد وطلب التوجيه عند الحاجة والعمل على تطوير مهاراتي حتى أتمكن من أداء المهام المطلوبة بكفاءة."],
-["كيف تتعامل مع ضغط العمل؟","أتعامل مع ضغط العمل بتنظيم المهام وتحديد الأولويات والمواعيد النهائية، ثم أقسّم العمل إلى خطوات واضحة. وإذا واجهت عائقًا قد يؤثر في التسليم، أتواصل مع المسؤول مبكرًا لبحث الحل المناسب."],
-["كيف تتعامل مع زميل يختلف معك في الرأي؟","أستمع إلى وجهة نظره وأحاول فهم أسباب الاختلاف، ثم أناقش الموضوع بهدوء اعتمادًا على الحقائق ومصلحة العمل. وإذا لم نتفق، أبحث عن حل مناسب أو أرجع للمسؤول وفق إجراءات العمل."],
-["اذكر موقفًا واجهت فيه مشكلة وكيف حللتها","مثال بصيغة STAR: في مشروع دراسي تأخر فريقنا لأن المهام لم تكن موزعة بوضوح (الموقف). كان عليّ المساعدة في إعادة تنظيم العمل (المهمة). اقترحت تقسيم المشروع وتحديد مسؤول لكل جزء واجتماع قصير للمتابعة كل يومين (الإجراء). سلّمنا في الموعد وتحسن التعاون بيننا (النتيجة). استبدل هذا بموقف حقيقي مررت به."],
-["أين ترى نفسك بعد خمس سنوات؟","أطمح إلى أن أكون قد اكتسبت خبرة قوية في تخصصي، وطورت مهاراتي المهنية، وأصبحت قادرًا على تحمل مسؤوليات أكبر والمساهمة بفاعلية في نجاح الفريق والجهة التي أعمل معها."],
-["ما توقعاتك للراتب؟","أتطلع إلى راتب عادل يتناسب مع طبيعة الوظيفة ومسؤولياتها ومتطلبات السوق. وأنا منفتح على مناقشة العرض الكامل والمزايا المرتبطة بالوظيفة. (اطلع قبل المقابلة على متوسط الرواتب لوظيفتك ومدينتك.)"],
-["هل تفضل العمل الفردي أم الجماعي؟","أستطيع العمل بالطريقتين؛ فالعمل الفردي يساعدني على التركيز وتحمل مسؤولية المهمة، والعمل الجماعي يتيح تبادل الخبرات وتنسيق الجهود. وأختار الطريقة التي تناسب متطلبات العمل."],
-["كيف تتعامل مع النقد أو الملاحظات؟","أتعامل مع الملاحظات باعتبارها فرصة للتعلم والتحسين. أستمع جيدًا، وأطلب التوضيح إذا احتجت إليه، ثم أطبق الملاحظات المناسبة وأتابع تطور أدائي."],
-["لماذا تركت وظيفتك السابقة؟","أركز على التطور المهني واكتساب خبرات إضافية والاستفادة من مهاراتي في مسؤوليات تتناسب مع أهدافي. وأحرص على الحديث باحترام عن جهة عملي السابقة، مع توضيح السبب الحقيقي للمغادرة باختصار ومهنية."],
-["ماذا تعرف عن جهتنا؟","اطلعت على المعلومات المتاحة عن جهتكم، وتعرفت على طبيعة نشاطها وخدماتها ومجال عملها. وأكثر ما لفت انتباهي هو [اذكر معلومة حقيقية عن الجهة]، وأرغب في فهم كيف يمكنني المساهمة في أعمال الفريق."],
-["كيف تتصرف إذا لم تعرف إجابة سؤال فني؟","سأوضح ما أعرفه بدقة، ولن أقدم معلومة غير متأكد منها على أنها حقيقة. بعد ذلك سأحدد ما أحتاج إلى التحقق منه، وأرجع إلى مصدر موثوق أو أطلب التوجيه المناسب."],
-["كيف ترتب أولوياتك إذا كانت لديك عدة مهام؟","أحدد المواعيد النهائية وأهمية كل مهمة وتأثيرها على بقية الأعمال، ثم أبدأ بالأكثر أولوية وأتابع التقدم. وإذا تعارضت المواعيد، أتواصل مع المسؤول لتوضيح الوضع والاتفاق على ترتيب مناسب."],
-["هل تستطيع العمل ضمن فريق؟","نعم، أحرص على التواصل الواضح واحترام أدوار الزملاء والالتزام بالمهام المتفق عليها. وأؤمن أن نجاح الفريق يعتمد على التعاون وتحمل كل شخص لمسؤوليته."],
-["هل لديك أسئلة لنا؟","نعم، أود معرفة أهم المهام التي تتوقعون من الموظف الجديد إنجازها خلال الأشهر الثلاثة الأولى، وما المهارات التي تميز الموظف الناجح في هذه الوظيفة؟"]
-];
-const data = [
-{n:"علوم الحاسب",t:"uni",d:"البرمجة، الخوارزميات، أنظمة الحاسب وحل المشكلات.",q:[
-["ما الفرق بين المتغير والثابت؟","المتغير قيمة يمكن تغييرها أثناء تنفيذ البرنامج، أما الثابت فتُعرّف قيمته لتبقى غير قابلة للتغيير وفق لغة البرمجة وطريقة تعريفه."],
-["ما المقصود بالخوارزمية؟","خطوات محددة ومنتهية لحل مشكلة أو تنفيذ مهمة، ويُقيّم الحل من حيث الصحة والكفاءة والوضوح."],
-["ما الفرق بين المصفوفة والقائمة المرتبطة؟","المصفوفة تخزّن العناصر عادةً في مواقع متجاورة وتتيح الوصول بالفهرس بكفاءة، بينما القائمة المرتبطة تتكون من عقد وروابط وتسهّل بعض عمليات الإدراج والحذف لكنها لا توفر وصولًا مباشرًا بالفهرس."],
-["ما معنى التعقيد الزمني Big O؟","طريقة لوصف نمو تكلفة تنفيذ الخوارزمية مع زيادة حجم المدخلات، مثل O(n) للنمو الخطي وO(n²) للنمو التربيعي."],
-["ما الفرق بين Compiler وInterpreter؟","المترجم يحوّل البرنامج أو جزءًا منه إلى صيغة أخرى قبل التنفيذ غالبًا، والمفسّر ينفذ التعليمات عبر بيئة تشغيل؛ والتفاصيل تختلف بين اللغات والأنظمة وقد تجمع بعض البيئات الطريقتين."]
-]},
-{n:"تقنية المعلومات والشبكات",t:"uni",d:"إدارة الأنظمة والشبكات والدعم التقني وأمن المعلومات.",q:[
-["ما وظيفة عنوان IP؟","عنوان منطقي يعرّف واجهة جهاز على شبكة IP ويساعد في توجيه الحزم إلى الوجهة المناسبة."],
-["ما الفرق بين TCP وUDP؟","TCP يوفر اتصالًا موثوقًا ومرتبًا مع إعادة الإرسال عند الحاجة، بينما UDP أقل تعقيدًا ولا يضمن التسليم أو الترتيب؛ ويُختار البروتوكول حسب التطبيق."],
-["ما وظيفة DNS؟","يحوّل أسماء النطاقات مثل example.com إلى سجلات يحتاجها النظام للوصول إلى الخدمات، ومنها عناوين IP."],
-["كيف تبدأ تشخيص انقطاع الإنترنت؟","أتحقق من الاتصال والطاقة والواي فاي والكابلات، ثم أختبر عنوان IP والبوابة وDNS تدريجيًا، وأراجع سجلات الجهاز والشبكة قبل تغيير الإعدادات."],
-["ما مبدأ أقل صلاحية؟","منح المستخدم أو الخدمة أقل قدر من الصلاحيات اللازمة لأداء المهمة، وتقليل مخاطر الخطأ أو إساءة الاستخدام."]
-]},
-{n:"الهندسة الكهربائية",t:"uni",d:"الدوائر والطاقة والتحكم والقياسات الكهربائية.",q:[
-["ما الفرق بين الجهد والتيار؟","الجهد فرق الطاقة الكهربائية لكل وحدة شحنة بين نقطتين، والتيار معدل تدفق الشحنة الكهربائية."],
-["ما قانون أوم؟","في عنصر أومي وتحت ظروف ثابتة: V = I × R، حيث الجهد V والتيار I والمقاومة R."],
-["ما الفرق بين التوصيل على التوالي والتوازي؟","في التوالي يمر التيار نفسه في العناصر وتُجمع المقاومات، أما في التوازي فالجهد نفسه على الفروع وتُجمع مقلوبات المقاومات."],
-["ما وظيفة القاطع الكهربائي؟","يفصل الدائرة عند حالات غير طبيعية مثل زيادة التيار أو القصر وفق نوع القاطع وتصنيفه، لحماية الدائرة وتقليل المخاطر."],
-["ما أهمية التأريض؟","يوفر مسارًا مناسبًا لتيار العطل ويساعد أنظمة الحماية على العمل، ويقلل خطر الصدمة عند تصميمه وتنفيذه بشكل صحيح."]
-]},
-{n:"الهندسة الميكانيكية",t:"uni",d:"الحرارة والموائع والتصميم والمواد والأنظمة الميكانيكية.",q:[
-["ما الفرق بين الكتلة والوزن؟","الكتلة مقدار المادة وتقاس بالكيلوغرام، أما الوزن فهو قوة الجاذبية المؤثرة في الجسم ويقاس بالنيوتن."],
-["ما القانون الأول للديناميكا الحرارية؟","هو مبدأ حفظ الطاقة: التغير في الطاقة الكلية للنظام يرتبط بالحرارة والشغل المتبادلين معه وفق اصطلاح الإشارات المستخدم."],
-["ما الفرق بين الإجهاد والانفعال؟","الإجهاد القوة الداخلية لكل وحدة مساحة، والانفعال مقياس التغير النسبي في الأبعاد مقارنةً بالأبعاد الأصلية."],
-["ما وظيفة المحمل Bearing؟","يدعم عمودًا أو جزءًا متحركًا ويقلل الاحتكاك أو يوجّه الحركة وينقل الأحمال بحسب نوعه."],
-["كيف تختار مادة لقطعة ميكانيكية؟","أحدد الأحمال ودرجة الحرارة والبيئة والتآكل والوزن والتصنيع والتكلفة والسلامة، ثم أقارن خواص المواد المناسبة."]
-]},
-{n:"إدارة الأعمال",t:"uni",d:"التخطيط والتنظيم والقيادة واتخاذ القرار.",q:[
-["ما الفرق بين الكفاءة والفاعلية؟","الكفاءة تعني استخدام الموارد بأقل هدر ممكن، والفاعلية تعني تحقيق الهدف المطلوب؛ وقد يكون العمل فعالًا لكنه غير كفء."],
-["ما المقصود بتحليل SWOT؟","أداة لتحديد نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية لدعم التخطيط."],
-["كيف تحدد أولوية المهام؟","أقيّم الأثر والاستعجال والموعد النهائي والاعتماد على مهام أخرى، ثم أراجع الأولويات مع المسؤول عند التعارض."],
-["ما مؤشرات الأداء KPI؟","مقاييس قابلة للمتابعة ترتبط بهدف واضح، مثل معدل إنجاز الطلبات أو رضا العملاء، مع تحديد طريقة القياس والفترة والمستهدف."],
-["كيف تتخذ قرارًا إداريًا؟","أعرّف المشكلة، أجمع بيانات موثوقة، أقارن البدائل والتكاليف والمخاطر، أختار الأنسب، ثم أتابع النتائج وأعدّل عند الحاجة."]
-]},
-{n:"المحاسبة والمالية",t:"uni",d:"التقارير المالية والتكاليف والميزانيات والتحليل.",q:[
-["ما المعادلة المحاسبية الأساسية؟","الأصول = الالتزامات + حقوق الملكية."],
-["ما الفرق بين قائمة الدخل وقائمة المركز المالي؟","قائمة الدخل تعرض الإيرادات والمصروفات والربح أو الخسارة خلال فترة، بينما قائمة المركز المالي (الميزانية العمومية) تعرض الأصول والالتزامات وحقوق الملكية في تاريخ محدد."],
-["ما الفرق بين الأساس النقدي وأساس الاستحقاق؟","في الأساس النقدي تسجل المعاملات عند قبض النقد أو دفعه، أما الاستحقاق فيسجل الإيرادات عند تحققها والمصروفات عند تكبدها وفق المعايير المعمول بها."],
-["ما معنى الإهلاك؟","توزيع تكلفة الأصل القابل للإهلاك على عمره الإنتاجي المتوقع بطريقة منهجية، مع مراعاة القيمة المتبقية والسياسة المحاسبية."],
-["كيف تراجع فرقًا في الحسابات؟","أطابق الأرصدة والمستندات، أتحقق من التوقيت والتصنيف والتكرار والإدخال، أوثق سبب الفرق، ثم أصححه وفق الصلاحيات والإجراءات."]
-]},
-{n:"التسويق",t:"uni",d:"فهم العملاء والمنتج والتسعير والترويج وقياس النتائج.",q:[
-["ما عناصر المزيج التسويقي 4Ps؟","المنتج Product، السعر Price، المكان أو التوزيع Place، والترويج Promotion."],
-["ما المقصود بالجمهور المستهدف؟","الشريحة التي صُممت لها الرسالة أو الخدمة بناءً على احتياجات وخصائص وسلوكيات محددة."],
-["ما الفرق بين الوصول والتحويل؟","الوصول يقيس عدد الأشخاص أو الحسابات التي وصلها المحتوى وفق تعريف المنصة، والتحويل يقيس تنفيذ الإجراء المطلوب مثل التسجيل أو الشراء."],
-["ما هو معدل التحويل؟","عدد التحويلات مقسومًا على عدد الفرص أو الزيارات المحددة في القياس، مضروبًا في 100%؛ ويجب تعريف المقام بوضوح."],
-["كيف تقيس نجاح حملة؟","أحدد الهدف والجمهور ومؤشرات الأداء مسبقًا، وأقارن النتائج بالتكلفة والمستهدف وخط الأساس، وأستخدم اختبارًا مناسبًا إن أمكن."]
-]},
-{n:"التمريض",t:"uni",d:"الرعاية المباشرة وتقييم المريض والسلامة والتوثيق.",q:[
-["ما الخطوات الأساسية لغسل اليدين؟","اتباع بروتوكول المنشأة: استخدام الماء والصابون عندما تكون اليدان متسختين بوضوح، أو مطهر كحولي في الحالات المناسبة، مع تغطية جميع الأسطح والالتزام بالمدة الموصى بها."],
-["ما العلامات الحيوية الأساسية؟","درجة الحرارة، النبض، معدل التنفس، ضغط الدم، وتشبع الأكسجين عند قياسه؛ وتُفسّر بحسب العمر والحالة والسياق السريري."],
-["ماذا تفعل إذا لاحظت تدهورًا مفاجئًا؟","أقيّم سلامة المكان والمريض بسرعة، أطلب المساعدة أو فريق الاستجابة حسب البروتوكول، أبدأ التدخلات المسموح بها ضمن كفاءتي، وأراقب وأوثق دون تأخير التصعيد."],
-["لماذا نتحقق من هوية المريض؟","لتقليل أخطاء إعطاء العلاج أو الإجراء، باستخدام معرفين معتمدين وفق سياسة المنشأة، وليس رقم الغرفة وحده."],
-["ما أهمية التوثيق التمريضي؟","يوفر سجلًا دقيقًا وفي الوقت المناسب للتقييم والرعاية والاستجابة، ويدعم استمرارية الرعاية والتواصل والمساءلة."]
-]},
-{n:"الطب والعلوم الصحية",t:"uni",d:"المعرفة الأساسية بالصحة والتقييم والسلامة السريرية.",q:[
-["ما الفرق بين العلامة والعَرَض؟","العلامة ملاحظة أو قياس يمكن التحقق منه مثل ارتفاع الحرارة، أما العَرَض فهو ما يشعر به المريض ويصفه مثل الألم."],
-["ما الفرق بين الحساسية والآثار الجانبية؟","الحساسية استجابة مناعية تجاه مادة معينة، بينما الأثر الجانبي تأثير غير مقصود للدواء لا يكون بالضرورة مناعيًا."],
-["ما المقصود بالوقاية الأولية؟","إجراءات تمنع حدوث المرض من الأساس، مثل التطعيم والتثقيف الصحي وتقليل عوامل الخطر."],
-["كيف تحافظ على سرية معلومات المريض؟","أصل إلى المعلومات عند الحاجة المهنية فقط، وأشاركها عبر القنوات المصرح بها مع الأشخاص المخولين، وأتبع الأنظمة وسياسات المنشأة."],
-["ماذا تفعل إذا لم تعرف إجابة سريرية؟","أصرّح بحدود معرفتي، وأرجع إلى مصدر أو مشرف موثوق، ولا أخمّن في قرار قد يؤثر على سلامة المريض."]
-]},
-{n:"الأمن السيبراني",t:"uni",d:"حماية الأنظمة والبيانات واكتشاف التهديدات والاستجابة لها.",q:[
-["ما مثلث CIA؟","السرية Confidentiality، والسلامة أو التكامل Integrity، والتوافر Availability؛ وهي أهداف أساسية لأمن المعلومات."],
-["ما التصيد الاحتيالي؟","محاولة خداع المستخدم برسالة أو موقع مزيف لدفعه إلى كشف معلومات أو فتح ملف ضار؛ يُتعامل معه بالتحقق والإبلاغ وعدم التفاعل مع الرابط المشبوه."],
-["ما الفرق بين التشفير والتجزئة Hashing؟","التشفير قابل للعكس بمفتاح مناسب، أما دالة التجزئة فتنتج قيمة ملخصة لا يُفترض استرجاع الأصل منها مباشرة، وتستخدم مثلًا للتحقق من السلامة وتخزين كلمات المرور مع آليات مناسبة."],
-["ماذا تفعل عند الاشتباه بحادث أمني؟","أتبع خطة الاستجابة المعتمدة، وأبلغ فريق الأمن فورًا، وأحافظ على الأدلة، ولا أحذف السجلات أو أغيّر النظام عشوائيًا."],
-["لماذا نستخدم المصادقة متعددة العوامل؟","لإضافة عامل تحقق آخر غير كلمة المرور، مما يصعّب الاستيلاء على الحساب حتى لو انكشفت كلمة المرور."]
-]},
-{n:"تقنية الحاسب والدعم الفني (كلية تقنية)",t:"tech",d:"تشخيص الأعطال وصيانة الأجهزة وأنظمة التشغيل.",q:[
-["كيف تشخّص جهازًا لا يعمل؟","أتحقق من مصدر الطاقة والكابل والمقبس ومؤشرات التشغيل، ثم أعزل السبب خطوة بخطوة وفق إجراءات السلامة وأوثق النتيجة."],
-["ما الفرق بين RAM والتخزين؟","RAM ذاكرة مؤقتة سريعة تستخدمها البرامج أثناء التشغيل وتفقد محتواها غالبًا عند انقطاع الطاقة، أما SSD أو HDD فيحفظ البيانات بصورة دائمة."],
-["ما وظيفة نظام التشغيل؟","يدير موارد الجهاز مثل المعالج والذاكرة والأجهزة والملفات، ويوفر خدمات لتشغيل التطبيقات والتفاعل مع المستخدم."],
-["ما فائدة النسخ الاحتياطي؟","يسمح باستعادة البيانات بعد الحذف أو التلف أو الهجمات؛ ويجب اختبار الاستعادة وحماية النسخ وتحديد دوريتها."],
-["كيف تتعامل مع طلب دعم فني؟","أجمع وصف المشكلة ورسائل الخطأ ووقت بدايتها، أحدد نطاق التأثير، أجرّب خطوات آمنة مع المستخدم، أو أصعّدها للفريق المختص وأوثق الحل."]
-]},
-{n:"تقنية الكهرباء (كلية تقنية)",t:"tech",d:"التمديدات والقياس والصيانة والسلامة الكهربائية.",q:[
-["ما أول إجراء قبل صيانة دائرة؟","اتباع إجراءات السلامة والعزل المعتمدة، وفصل مصادر الطاقة وتطبيق القفل ووضع بطاقة التحذير عند انطباقها، والتحقق من انعدام الجهد بأداة مناسبة بواسطة شخص مؤهل."],
-["ما الفرق بين الفيوز والقاطع؟","كلاهما يحمي من زيادة التيار وفق تصنيفه؛ الفيوز ينصهر ويحتاج للاستبدال بعد عمله، والقاطع يمكن إعادة ضبطه بعد تحديد سبب الفصل ومعالجته."],
-["ما الجهاز المستخدم لقياس الجهد؟","الفولتميتر أو الملتيميتر؛ يُضبط على الوظيفة والمدى الصحيحين، مع اختيار نقاط القياس وتوصيل المجسات وفق تعليمات الجهاز والسلامة."],
-["لماذا لا نزيد قيمة القاطع عشوائيًا؟","لأن القاطع يجب أن يتناسب مع سعة الأسلاك وتصميم الدائرة؛ زيادته دون حساب قد تمنع الحماية المناسبة وتسبب سخونة أو حريقًا."],
-["ماذا تفعل إذا شممت رائحة احتراق؟","لا ألمس الأجزاء المكشوفة، وأبتعد عن الخطر، وأفصل الطاقة فقط إذا كان ذلك آمنًا ومسموحًا، وأبلغ المسؤول المختص وأتبع إجراءات الطوارئ."]
-]},
-{n:"تقنية الميكانيكا (كلية تقنية)",t:"tech",d:"الصيانة الميكانيكية والتشغيل والقياس والوقاية.",q:[
-["ما الصيانة الوقائية؟","صيانة مخططة على فترات أو وفق ساعات التشغيل لتقليل احتمالية الأعطال، مثل الفحص والتشحيم وتغيير الأجزاء وفق تعليمات المصنع."],
-["لماذا نستخدم التشحيم؟","لتقليل الاحتكاك والتآكل والحرارة في الأجزاء المتحركة، مع اختيار مادة التشحيم والكمية حسب مواصفات المعدة."],
-["ما وظيفة القدمة ذات الورنية؟","قياس الأبعاد الخارجية والداخلية والأعماق ضمن مدى ودقة الأداة."],
-["ماذا يعني الاهتزاز غير الطبيعي في آلة؟","قد يشير إلى عدم اتزان أو سوء محاذاة أو تلف محمل أو ارتخاء أو أسباب أخرى؛ يجب اتباع إجراءات الفحص وعدم افتراض سبب واحد دون قياس."],
-["ما أهمية تصريح العمل؟","ينظم العمل عالي الخطورة ويحدد الأخطار والعزل والاحتياطات والمسؤوليات والموافقات قبل البدء وفق نظام المنشأة."]
-]},
-{n:"تقنية الإدارة والأعمال (كلية تقنية)",t:"tech",d:"الأعمال المكتبية وخدمة العملاء والمخزون والتنسيق الإداري.",q:[
-["كيف تنظم المواعيد والمهام؟","أستخدم تقويمًا وقائمة مهام، أحدد الأولوية والموعد النهائي، وأؤكد المواعيد المهمة وأحدّث المعنيين عند أي تغيير."],
-["كيف تتعامل مع عميل غاضب؟","أستمع دون مقاطعة، أظهر تفهمي، أتحقق من التفاصيل، أوضح ما يمكنني فعله ضمن الصلاحيات، وأتابع الحل أو أصعّد الطلب."],
-["ما أهمية دقة إدخال البيانات؟","لأن الأخطاء قد تؤثر في القرارات والفواتير والتقارير؛ أستخدم التحقق من الحقول والمراجعة ومطابقة المستندات وحماية البيانات."],
-["كيف تتابع المخزون؟","أسجل الوارد والمنصرف، وأطابق الكميات الفعلية مع النظام، وأراقب حد إعادة الطلب والصلاحية حسب طبيعة المواد."],
-["كيف تتعامل مع معلومات سرية؟","أستخدم الأنظمة المصرح بها فقط، ولا أشارك البيانات إلا مع المخولين ولغرض العمل، وأتبع سياسة حفظ الملفات والتخلص منها."]
-]}
-];
-
-/* ---------- قسم التجهيز ---------- */
-const prep = [
- {id:"before",name:"قبل المقابلة",type:"check",groups:[
-  ["قبل المقابلة بأسبوع",["اقرأ الوصف الوظيفي وحدد أهم 3 مهارات مطلوبة","ابحث عن الجهة: نشاطها وخدماتها وآخر أخبارها","راجع سيرتك الذاتية وتأكد أن كل معلومة فيها تستطيع شرحها","جهّز 3 مواقف حقيقية بصيغة STAR (مشكلة، عمل جماعي، إنجاز)","اطلع على متوسط الرواتب لوظيفتك ومدينتك"]],
-  ["قبل المقابلة بيوم",["تدرّب على الأسئلة الشائعة بصوت عالٍ أو مع صديق","جهّز سؤالين أو ثلاثة لتسألها للجنة","جهّز أوراقك: الهوية، نسخ السيرة، الشهادات، خطاب الدعوة","اعرف مكان المقابلة وطريقك ووقت الوصول المتوقع","جهّز ملابسك واكوِها، واشحن جوالك","نم مبكرًا"]],
-  ["إن كانت المقابلة عن بُعد",["اختبر الكاميرا والمايك والإنترنت قبلها بساعة","اختر مكانًا هادئًا وخلفية مرتبة وإضاءة أمامك","ادخل الرابط قبل الموعد بخمس دقائق","جهّز نسخة من سيرتك وورقة ملاحظات أمامك"]]
- ]},
- {id:"outfit",name:"اللبس والمظهر",type:"check",groups:[
-  ["القاعدة العامة",["الزم الرسمي والمرتب، فالأفضل أن تزيد في الرسمية على أن تقلّ","تأكد أن الملابس نظيفة ومكوية وبمقاسك","اسأل عن الزي المطلوب إن كانت الوظيفة ميدانية أو فنية"]],
-  ["للرجال",["ثوب أبيض نظيف مع شماغ أو غترة مرتبة، أو بدلة رسمية حسب الجهة","حذاء نظيف ولون هادئ","شعر ولحية مرتبان، وأظافر قصيرة","عطر خفيف غير نفّاذ"]],
-  ["للنساء",["لبس رسمي محتشم بألوان هادئة، وعباءة مرتبة حسب مكان المقابلة","مكياج وعطر خفيفان","حقيبة بسيطة تتسع لأوراقك فقط","حذاء مريح تمشي به براحة"]],
-  ["للمقابلة عن بُعد",["البس كاملًا وليس القميص فقط، فقد تحتاج للوقوف","تجنب الألوان اللامعة والأنماط المزدحمة أمام الكاميرا"]]
- ]},
- {id:"arrive",name:"الوصول والدخول",type:"check",groups:[
-  ["الوصول",["اخرج مبكرًا واحسب الزحام ومكان الموقف","صِل قبل الموعد بنحو 15 دقيقة، لا أبكر بكثير ولا متأخرًا","إن تأخرت بسبب ظرف طارئ، اتصل وأبلغهم فورًا"]],
-  ["عند الدخول",["أغلق الجوال أو اجعله صامتًا","عامل الاستقبال والموظفين باحترام، فقد يُسألون عن انطباعهم","سلّم بتحية الإسلام وصافح إذا بادروا بذلك، وأجب بهدوء","اجلس بعد أن يُشار إليك، وبظهر مستقيم"]],
-  ["أثناء الحديث",["انظر إلى من يسألك وابتسم بشكل طبيعي","لا تقاطع، واستمع للسؤال كاملًا قبل الإجابة","اجعل الإجابة بين دقيقة ودقيقتين","اختم بشكر اللجنة وتأكيد اهتمامك بالوظيفة"]]
- ]},
- {id:"mistakes",name:"أخطاء شائعة",type:"pairs",pairs:[
-  ["التأخر أو الوصول دون معرفة المكان","اعرف الطريق قبل يوم، وصِل قبل الموعد بربع ساعة"],
-  ["حفظ الإجابات حرفيًا","احفظ الأفكار الرئيسة فقط، وتكلم بأسلوبك"],
-  ["إجابات عامة مثل «أنا مجتهد» دون دليل","أضف موقفًا حقيقيًا يثبت كل صفة"],
-  ["انتقاد الجهة أو المدير السابق","تحدث عن ما تعلمته وما تطمح إليه"],
-  ["المبالغة أو الكذب في السيرة","كن صادقًا، فالمعلومة قد تُتحقق منها بسهولة"],
-  ["إجابات طويلة تتشعب","قدّم الخلاصة أولًا ثم التفصيل في دقيقة أو دقيقتين"],
-  ["أن تكون أول أسئلتك عن الراتب والإجازات","اسأل عن الدور والمهام أولًا، وناقش الراتب عندما يُفتح الموضوع"],
-  ["الإجابة بـ «لا أسئلة عندي»","جهّز سؤالين عن الفريق أو المهام أو التطوير"],
-  ["استخدام الجوال أو اللهجة المتساهلة جدًا","جوالك صامت، ولغة مهذبة واضحة"],
-  ["الصمت أو الارتباك عند سؤال لا تعرفه","اعترف بحدود معرفتك وبيّن كيف ستتعلمه"]
- ]},
- {id:"surprise",name:"أسئلة غير متوقعة",type:"surprise"}
-];
-const total = prep.filter(p=>p.type==="check").reduce((s,p)=>s+p.groups.reduce((a,g)=>a+g[1].length,0),0);
-const $ = id => document.getElementById(id);
-$('n1').textContent = general.length; $('n2').textContent = data.length;
-$('n3').textContent = data.reduce((s,d)=>s+d.q.length,0); $('n4').textContent = total;
-
-let active = 'before';
-function renderTabs(){
-  $('tabs').innerHTML = prep.map(p=>`<button class="tab" role="tab" id="tab-${p.id}" aria-selected="${p.id===active}" aria-controls="panel" data-id="${p.id}" type="button">${p.name}</button>`).join('');
-  $('tabs').querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.id;renderTabs();renderPanel()}));
-  $('panel').setAttribute('aria-labelledby','tab-'+active);
+const DEFAULT={"auth":{"u":"admin","h":"c4e9dd94e61ad56c725e812919e7aec1ef419056248aff1af46ee2f3714563c0"},"general":[{"q":"عرّفنا بنفسك","analysis":"سؤال افتتاحي تقيس به اللجنة أسلوبك في التواصل وقدرتك على التلخيص. المقصود: تعريف مختصر بك (تخصصك ومهاراتك وهدفك) في دقيقة تقريبًا، وليس سرد قصة حياتك.","a":"أنا خريج/خريجة تخصص [اسم التخصص]، وخلال دراستي اكتسبت معرفة ومهارات في [أهم المهارات]. أطمح إلى بدء مسيرتي المهنية في بيئة تساعدني على تطوير مهاراتي وتطبيق ما تعلمته، وأحرص على التعلم والعمل بروح الفريق وتحمل المسؤولية."},{"q":"لماذا تريد العمل معنا؟","analysis":"تريد اللجنة معرفة هل بحثت عن الجهة وهل رغبتك حقيقية. المقصود: ربط ما تعرفه عن الجهة بمهاراتك ورغبتك في التطور.","a":"أرغب في العمل لديكم لأن طبيعة الوظيفة تتناسب مع تخصصي ومهاراتي، وأرى أنها فرصة لتطبيق ما تعلمته واكتساب خبرة عملية. وقد اطلعت على نشاط الجهة، وأرغب في المساهمة في تحقيق أهداف الفريق."},{"q":"لماذا نختارك لهذه الوظيفة؟","analysis":"هذه فرصتك لتسويق نفسك. المقصود: معرفة ما يميزك عن غيرك وكيف تفيد الجهة، مع دليل أو مثال بدل الكلام العام.","a":"أعتقد أنني مناسب لهذه الوظيفة لأن لدي أساسًا علميًا في تخصصي، واستعدادًا للتعلم والتطور، وأحرص على الالتزام بالمواعيد وتحمل المسؤولية. كما أتقبل الملاحظات وأسعى إلى تحسين أدائي باستمرار."},{"q":"ما نقاط قوتك؟","analysis":"يقيس وعيك بنفسك. المقصود: اختيار قوتين أو ثلاث مرتبطة بالوظيفة، وتدعم كل واحدة بمثال حقيقي.","a":"من أبرز نقاط قوتي الالتزام والتنظيم وسرعة التعلم. أحرص على إنجاز المهام بدقة وترتيب الأولويات، وأتعاون مع الآخرين وأبحث عن حلول عملية عند مواجهة المشكلات. (اذكر مثالًا واحدًا يثبت كل نقطة.)"},{"q":"ما نقطة ضعفك؟","analysis":"يقيس صدقك وقدرتك على تطوير نفسك. المقصود: ضعف حقيقي وبسيط لا يمس أساس الوظيفة، مع خطوات تعالجه بها.","a":"أحيانًا أقضي وقتًا أطول من اللازم في مراجعة عملي للتأكد من دقته، لكنني أعمل على تحسين ذلك من خلال تحديد وقت لكل مهمة وتحقيق التوازن بين الدقة وسرعة الإنجاز. (هذه إجابة شائعة؛ الأفضل أن تختار ضعفًا حقيقيًا وبسيطًا وتذكر كيف تعالجه.)"},{"q":"لماذا اخترت تخصصك؟","analysis":"يقيس دوافعك وجديتك في المجال. المقصود: سبب حقيقي لاختيارك التخصص، وما استفدته منه خلال دراستك.","a":"اخترت تخصصي لأنني مهتم بمجاله وأرغب في اكتساب معرفة ومهارات عملية فيه. وخلال دراستي تعرفت على جوانب مختلفة من التخصص، وأطمح إلى تطوير نفسي واستخدام ما تعلمته في سوق العمل."},{"q":"ليس لديك خبرة عملية، لماذا نوظفك؟","analysis":"اعتراض شائع على الخريجين الجدد. المقصود: هل تتعامل مع نقص الخبرة بثقة؟ أظهر استعدادك للتعلم وما يعوّض الخبرة كالمشاريع والتدريب.","a":"صحيح أن خبرتي العملية ما زالت محدودة، لكن لدي أساسًا علميًا من دراستي واستعدادًا للتعلم والتدريب. وأنا مستعد لبذل الجهد وطلب التوجيه عند الحاجة والعمل على تطوير مهاراتي حتى أتمكن من أداء المهام المطلوبة بكفاءة."},{"q":"كيف تتعامل مع ضغط العمل؟","analysis":"يقيس تنظيمك وهدوءك تحت الضغط. المقصود: طريقة عملية: ترتيب الأولويات، وتقسيم العمل، والتواصل المبكر عند التعثر.","a":"أتعامل مع ضغط العمل بتنظيم المهام وتحديد الأولويات والمواعيد النهائية، ثم أقسّم العمل إلى خطوات واضحة. وإذا واجهت عائقًا قد يؤثر في التسليم، أتواصل مع المسؤول مبكرًا لبحث الحل المناسب."},{"q":"كيف تتعامل مع زميل يختلف معك في الرأي؟","analysis":"يقيس مهاراتك في التعامل مع الخلاف. المقصود: أنك تستمع، وتناقش بالحقائق، وتحافظ على العلاقة المهنية.","a":"أستمع إلى وجهة نظره وأحاول فهم أسباب الاختلاف، ثم أناقش الموضوع بهدوء اعتمادًا على الحقائق ومصلحة العمل. وإذا لم نتفق، أبحث عن حل مناسب أو أرجع للمسؤول وفق إجراءات العمل."},{"q":"اذكر موقفًا واجهت فيه مشكلة وكيف حللتها","analysis":"سؤال سلوكي يطلب دليلًا من تجربتك على حل المشكلات. المقصود: أجب بأسلوب STAR: موقف حقيقي، ثم مهمتك، ثم ما فعلته، ثم النتيجة.","a":"مثال بصيغة STAR: في مشروع دراسي تأخر فريقنا لأن المهام لم تكن موزعة بوضوح (الموقف). كان عليّ المساعدة في إعادة تنظيم العمل (المهمة). اقترحت تقسيم المشروع وتحديد مسؤول لكل جزء واجتماع قصير للمتابعة كل يومين (الإجراء). سلّمنا في الموعد وتحسن التعاون بيننا (النتيجة). استبدل هذا بموقف حقيقي مررت به."},{"q":"أين ترى نفسك بعد خمس سنوات؟","analysis":"يقيس طموحك واستقرارك. المقصود: هدف مهني واقعي مرتبط بالمجال والجهة، دون مبالغة.","a":"أطمح إلى أن أكون قد اكتسبت خبرة قوية في تخصصي، وطورت مهاراتي المهنية، وأصبحت قادرًا على تحمل مسؤوليات أكبر والمساهمة بفاعلية في نجاح الفريق والجهة التي أعمل معها."},{"q":"ما توقعاتك للراتب؟","analysis":"سؤال حساس يقيس توقعاتك ووعيك بالسوق. المقصود: عدم التسرع بذكر رقم، والاطلاع مسبقًا على متوسط الرواتب، والانفتاح على مناقشة العرض.","a":"أتطلع إلى راتب عادل يتناسب مع طبيعة الوظيفة ومسؤولياتها ومتطلبات السوق. وأنا منفتح على مناقشة العرض الكامل والمزايا المرتبطة بالوظيفة. (اطلع قبل المقابلة على متوسط الرواتب لوظيفتك ومدينتك.)"},{"q":"هل تفضل العمل الفردي أم الجماعي؟","analysis":"يقيس مرونتك. المقصود: أنك قادر على العمل الفردي والجماعي حسب حاجة المهمة.","a":"أستطيع العمل بالطريقتين؛ فالعمل الفردي يساعدني على التركيز وتحمل مسؤولية المهمة، والعمل الجماعي يتيح تبادل الخبرات وتنسيق الجهود. وأختار الطريقة التي تناسب متطلبات العمل."},{"q":"كيف تتعامل مع النقد أو الملاحظات؟","analysis":"يقيس تقبلك للملاحظات. المقصود: أنك تستمع، وتطلب التوضيح، وتطبّق وتتحسن.","a":"أتعامل مع الملاحظات باعتبارها فرصة للتعلم والتحسين. أستمع جيدًا، وأطلب التوضيح إذا احتجت إليه، ثم أطبق الملاحظات المناسبة وأتابع تطور أدائي."},{"q":"لماذا تركت وظيفتك السابقة؟","analysis":"يقيس احترامك وصدقك. المقصود: سبب مهني مختصر وصادق، دون ذم الجهة السابقة.","a":"أركز على التطور المهني واكتساب خبرات إضافية والاستفادة من مهاراتي في مسؤوليات تتناسب مع أهدافي. وأحرص على الحديث باحترام عن جهة عملي السابقة، مع توضيح السبب الحقيقي للمغادرة باختصار ومهنية."},{"q":"ماذا تعرف عن جهتنا؟","analysis":"يقيس مدى بحثك واهتمامك. المقصود: معلومات حقيقية عن نشاط الجهة، ثم ربطها باهتمامك.","a":"اطلعت على المعلومات المتاحة عن جهتكم، وتعرفت على طبيعة نشاطها وخدماتها ومجال عملها. وأكثر ما لفت انتباهي هو [اذكر معلومة حقيقية عن الجهة]، وأرغب في فهم كيف يمكنني المساهمة في أعمال الفريق."},{"q":"كيف تتصرف إذا لم تعرف إجابة سؤال فني؟","analysis":"يقيس أمانتك الفنية. المقصود: عدم التخمين بثقة، وبيان ما تعرفه وطريقتك للوصول إلى الجواب.","a":"سأوضح ما أعرفه بدقة، ولن أقدم معلومة غير متأكد منها على أنها حقيقة. بعد ذلك سأحدد ما أحتاج إلى التحقق منه، وأرجع إلى مصدر موثوق أو أطلب التوجيه المناسب."},{"q":"كيف ترتب أولوياتك إذا كانت لديك عدة مهام؟","analysis":"يقيس تخطيطك وإدارتك للوقت. المقصود: معايير واضحة مثل الموعد النهائي والأهمية والأثر، والتواصل عند التعارض.","a":"أحدد المواعيد النهائية وأهمية كل مهمة وتأثيرها على بقية الأعمال، ثم أبدأ بالأكثر أولوية وأتابع التقدم. وإذا تعارضت المواعيد، أتواصل مع المسؤول لتوضيح الوضع والاتفاق على ترتيب مناسب."},{"q":"هل تستطيع العمل ضمن فريق؟","analysis":"يقيس روح التعاون. المقصود: مثال على دورك داخل فريق وكيف تتواصل وتتحمل مسؤوليتك.","a":"نعم، أحرص على التواصل الواضح واحترام أدوار الزملاء والالتزام بالمهام المتفق عليها. وأؤمن أن نجاح الفريق يعتمد على التعاون وتحمل كل شخص لمسؤوليته."},{"q":"هل لديك أسئلة لنا؟","analysis":"فرصة لإظهار اهتمامك. المقصود: أسئلة عن المهام والتطوير والفريق، وليس عن الراتب والإجازات أولًا.","a":"نعم، أود معرفة أهم المهام التي تتوقعون من الموظف الجديد إنجازها خلال الأشهر الثلاثة الأولى، وما المهارات التي تميز الموظف الناجح في هذه الوظيفة؟"}],"majors":[{"n":"علوم الحاسب","t":"uni","d":"البرمجة، الخوارزميات، أنظمة الحاسب وحل المشكلات.","q":[{"q":"ما الفرق بين المتغير والثابت؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (المتغير والثابت). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"المتغير قيمة يمكن تغييرها أثناء تنفيذ البرنامج، أما الثابت فتُعرّف قيمته لتبقى غير قابلة للتغيير وفق لغة البرمجة وطريقة تعريفه."},{"q":"ما المقصود بالخوارزمية؟","analysis":"سؤال تعريفي في مجال علوم الحاسب: «ما المقصود بالخوارزمية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"خطوات محددة ومنتهية لحل مشكلة أو تنفيذ مهمة، ويُقيّم الحل من حيث الصحة والكفاءة والوضوح."},{"q":"ما الفرق بين المصفوفة والقائمة المرتبطة؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (المصفوفة والقائمة المرتبطة). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"المصفوفة تخزّن العناصر عادةً في مواقع متجاورة وتتيح الوصول بالفهرس بكفاءة، بينما القائمة المرتبطة تتكون من عقد وروابط وتسهّل بعض عمليات الإدراج والحذف لكنها لا توفر وصولًا مباشرًا بالفهرس."},{"q":"ما معنى التعقيد الزمني Big O؟","analysis":"سؤال تعريفي في مجال علوم الحاسب: «ما معنى التعقيد الزمني Big O؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"طريقة لوصف نمو تكلفة تنفيذ الخوارزمية مع زيادة حجم المدخلات، مثل O(n) للنمو الخطي وO(n²) للنمو التربيعي."},{"q":"ما الفرق بين Compiler وInterpreter؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (Compiler وInterpreter). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"المترجم يحوّل البرنامج أو جزءًا منه إلى صيغة أخرى قبل التنفيذ غالبًا، والمفسّر ينفذ التعليمات عبر بيئة تشغيل؛ والتفاصيل تختلف بين اللغات والأنظمة وقد تجمع بعض البيئات الطريقتين."}]},{"n":"تقنية المعلومات والشبكات","t":"uni","d":"إدارة الأنظمة والشبكات والدعم التقني وأمن المعلومات.","q":[{"q":"ما وظيفة عنوان IP؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة عنوان IP). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"عنوان منطقي يعرّف واجهة جهاز على شبكة IP ويساعد في توجيه الحزم إلى الوجهة المناسبة."},{"q":"ما الفرق بين TCP وUDP؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (TCP وUDP). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"TCP يوفر اتصالًا موثوقًا ومرتبًا مع إعادة الإرسال عند الحاجة، بينما UDP أقل تعقيدًا ولا يضمن التسليم أو الترتيب؛ ويُختار البروتوكول حسب التطبيق."},{"q":"ما وظيفة DNS؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة DNS). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يحوّل أسماء النطاقات مثل example.com إلى سجلات يحتاجها النظام للوصول إلى الخدمات، ومنها عناوين IP."},{"q":"كيف تبدأ تشخيص انقطاع الإنترنت؟","analysis":"سؤال عملي: «كيف تبدأ تشخيص انقطاع الإنترنت؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أتحقق من الاتصال والطاقة والواي فاي والكابلات، ثم أختبر عنوان IP والبوابة وDNS تدريجيًا، وأراجع سجلات الجهاز والشبكة قبل تغيير الإعدادات."},{"q":"ما مبدأ أقل صلاحية؟","analysis":"سؤال تعريفي في مجال تقنية المعلومات والشبكات: «ما مبدأ أقل صلاحية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"منح المستخدم أو الخدمة أقل قدر من الصلاحيات اللازمة لأداء المهمة، وتقليل مخاطر الخطأ أو إساءة الاستخدام."}]},{"n":"الهندسة الكهربائية","t":"uni","d":"الدوائر والطاقة والتحكم والقياسات الكهربائية.","q":[{"q":"ما الفرق بين الجهد والتيار؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الجهد والتيار). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الجهد فرق الطاقة الكهربائية لكل وحدة شحنة بين نقطتين، والتيار معدل تدفق الشحنة الكهربائية."},{"q":"ما قانون أوم؟","analysis":"سؤال تعريفي في مجال الهندسة الكهربائية: «ما قانون أوم؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"في عنصر أومي وتحت ظروف ثابتة: V = I × R، حيث الجهد V والتيار I والمقاومة R."},{"q":"ما الفرق بين التوصيل على التوالي والتوازي؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (التوصيل على التوالي والتوازي). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"في التوالي يمر التيار نفسه في العناصر وتُجمع المقاومات، أما في التوازي فالجهد نفسه على الفروع وتُجمع مقلوبات المقاومات."},{"q":"ما وظيفة القاطع الكهربائي؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة القاطع الكهربائي). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يفصل الدائرة عند حالات غير طبيعية مثل زيادة التيار أو القصر وفق نوع القاطع وتصنيفه، لحماية الدائرة وتقليل المخاطر."},{"q":"ما أهمية التأريض؟","analysis":"يسأل عن الغرض من الشيء ودوره (أهمية التأريض). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يوفر مسارًا مناسبًا لتيار العطل ويساعد أنظمة الحماية على العمل، ويقلل خطر الصدمة عند تصميمه وتنفيذه بشكل صحيح."}]},{"n":"الهندسة الميكانيكية","t":"uni","d":"الحرارة والموائع والتصميم والمواد والأنظمة الميكانيكية.","q":[{"q":"ما الفرق بين الكتلة والوزن؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الكتلة والوزن). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الكتلة مقدار المادة وتقاس بالكيلوغرام، أما الوزن فهو قوة الجاذبية المؤثرة في الجسم ويقاس بالنيوتن."},{"q":"ما القانون الأول للديناميكا الحرارية؟","analysis":"سؤال تعريفي في مجال الهندسة الميكانيكية: «ما القانون الأول للديناميكا الحرارية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"هو مبدأ حفظ الطاقة: التغير في الطاقة الكلية للنظام يرتبط بالحرارة والشغل المتبادلين معه وفق اصطلاح الإشارات المستخدم."},{"q":"ما الفرق بين الإجهاد والانفعال؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الإجهاد والانفعال). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الإجهاد القوة الداخلية لكل وحدة مساحة، والانفعال مقياس التغير النسبي في الأبعاد مقارنةً بالأبعاد الأصلية."},{"q":"ما وظيفة المحمل Bearing؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة المحمل Bearing). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يدعم عمودًا أو جزءًا متحركًا ويقلل الاحتكاك أو يوجّه الحركة وينقل الأحمال بحسب نوعه."},{"q":"كيف تختار مادة لقطعة ميكانيكية؟","analysis":"سؤال عملي: «كيف تختار مادة لقطعة ميكانيكية؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أحدد الأحمال ودرجة الحرارة والبيئة والتآكل والوزن والتصنيع والتكلفة والسلامة، ثم أقارن خواص المواد المناسبة."}]},{"n":"إدارة الأعمال","t":"uni","d":"التخطيط والتنظيم والقيادة واتخاذ القرار.","q":[{"q":"ما الفرق بين الكفاءة والفاعلية؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الكفاءة والفاعلية). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الكفاءة تعني استخدام الموارد بأقل هدر ممكن، والفاعلية تعني تحقيق الهدف المطلوب؛ وقد يكون العمل فعالًا لكنه غير كفء."},{"q":"ما المقصود بتحليل SWOT؟","analysis":"سؤال تعريفي في مجال إدارة الأعمال: «ما المقصود بتحليل SWOT؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"أداة لتحديد نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية لدعم التخطيط."},{"q":"كيف تحدد أولوية المهام؟","analysis":"سؤال عملي: «كيف تحدد أولوية المهام؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أقيّم الأثر والاستعجال والموعد النهائي والاعتماد على مهام أخرى، ثم أراجع الأولويات مع المسؤول عند التعارض."},{"q":"ما مؤشرات الأداء KPI؟","analysis":"سؤال تعريفي في مجال إدارة الأعمال: «ما مؤشرات الأداء KPI؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"مقاييس قابلة للمتابعة ترتبط بهدف واضح، مثل معدل إنجاز الطلبات أو رضا العملاء، مع تحديد طريقة القياس والفترة والمستهدف."},{"q":"كيف تتخذ قرارًا إداريًا؟","analysis":"سؤال عملي: «كيف تتخذ قرارًا إداريًا؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أعرّف المشكلة، أجمع بيانات موثوقة، أقارن البدائل والتكاليف والمخاطر، أختار الأنسب، ثم أتابع النتائج وأعدّل عند الحاجة."}]},{"n":"المحاسبة والمالية","t":"uni","d":"التقارير المالية والتكاليف والميزانيات والتحليل.","q":[{"q":"ما المعادلة المحاسبية الأساسية؟","analysis":"سؤال تعريفي في مجال المحاسبة والمالية: «ما المعادلة المحاسبية الأساسية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"الأصول = الالتزامات + حقوق الملكية."},{"q":"ما الفرق بين قائمة الدخل وقائمة المركز المالي؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (قائمة الدخل وقائمة المركز المالي). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"قائمة الدخل تعرض الإيرادات والمصروفات والربح أو الخسارة خلال فترة، بينما قائمة المركز المالي (الميزانية العمومية) تعرض الأصول والالتزامات وحقوق الملكية في تاريخ محدد."},{"q":"ما الفرق بين الأساس النقدي وأساس الاستحقاق؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الأساس النقدي وأساس الاستحقاق). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"في الأساس النقدي تسجل المعاملات عند قبض النقد أو دفعه، أما الاستحقاق فيسجل الإيرادات عند تحققها والمصروفات عند تكبدها وفق المعايير المعمول بها."},{"q":"ما معنى الإهلاك؟","analysis":"سؤال تعريفي في مجال المحاسبة والمالية: «ما معنى الإهلاك؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"توزيع تكلفة الأصل القابل للإهلاك على عمره الإنتاجي المتوقع بطريقة منهجية، مع مراعاة القيمة المتبقية والسياسة المحاسبية."},{"q":"كيف تراجع فرقًا في الحسابات؟","analysis":"سؤال عملي: «كيف تراجع فرقًا في الحسابات؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أطابق الأرصدة والمستندات، أتحقق من التوقيت والتصنيف والتكرار والإدخال، أوثق سبب الفرق، ثم أصححه وفق الصلاحيات والإجراءات."}]},{"n":"التسويق","t":"uni","d":"فهم العملاء والمنتج والتسعير والترويج وقياس النتائج.","q":[{"q":"ما عناصر المزيج التسويقي 4Ps؟","analysis":"سؤال تعريفي في مجال التسويق: «ما عناصر المزيج التسويقي 4Ps؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"المنتج Product، السعر Price، المكان أو التوزيع Place، والترويج Promotion."},{"q":"ما المقصود بالجمهور المستهدف؟","analysis":"سؤال تعريفي في مجال التسويق: «ما المقصود بالجمهور المستهدف؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"الشريحة التي صُممت لها الرسالة أو الخدمة بناءً على احتياجات وخصائص وسلوكيات محددة."},{"q":"ما الفرق بين الوصول والتحويل؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الوصول والتحويل). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الوصول يقيس عدد الأشخاص أو الحسابات التي وصلها المحتوى وفق تعريف المنصة، والتحويل يقيس تنفيذ الإجراء المطلوب مثل التسجيل أو الشراء."},{"q":"ما هو معدل التحويل؟","analysis":"سؤال تعريفي في مجال التسويق: «ما هو معدل التحويل؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"عدد التحويلات مقسومًا على عدد الفرص أو الزيارات المحددة في القياس، مضروبًا في 100%؛ ويجب تعريف المقام بوضوح."},{"q":"كيف تقيس نجاح حملة؟","analysis":"سؤال عملي: «كيف تقيس نجاح حملة؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أحدد الهدف والجمهور ومؤشرات الأداء مسبقًا، وأقارن النتائج بالتكلفة والمستهدف وخط الأساس، وأستخدم اختبارًا مناسبًا إن أمكن."}]},{"n":"التمريض","t":"uni","d":"الرعاية المباشرة وتقييم المريض والسلامة والتوثيق.","q":[{"q":"ما الخطوات الأساسية لغسل اليدين؟","analysis":"سؤال تعريفي في مجال التمريض: «ما الخطوات الأساسية لغسل اليدين؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"اتباع بروتوكول المنشأة: استخدام الماء والصابون عندما تكون اليدان متسختين بوضوح، أو مطهر كحولي في الحالات المناسبة، مع تغطية جميع الأسطح والالتزام بالمدة الموصى بها."},{"q":"ما العلامات الحيوية الأساسية؟","analysis":"سؤال تعريفي في مجال التمريض: «ما العلامات الحيوية الأساسية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"درجة الحرارة، النبض، معدل التنفس، ضغط الدم، وتشبع الأكسجين عند قياسه؛ وتُفسّر بحسب العمر والحالة والسياق السريري."},{"q":"ماذا تفعل إذا لاحظت تدهورًا مفاجئًا؟","analysis":"سؤال تعريفي في مجال التمريض: «ماذا تفعل إذا لاحظت تدهورًا مفاجئًا؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"أقيّم سلامة المكان والمريض بسرعة، أطلب المساعدة أو فريق الاستجابة حسب البروتوكول، أبدأ التدخلات المسموح بها ضمن كفاءتي، وأراقب وأوثق دون تأخير التصعيد."},{"q":"لماذا نتحقق من هوية المريض؟","analysis":"سؤال تعليلي: «لماذا نتحقق من هوية المريض؟» المقصود: ألا تحفظ الحكم فقط بل تفهم سببه. ابدأ بالسبب الرئيسي ثم اذكر ما قد يحدث لو لم يُراعَ.","a":"لتقليل أخطاء إعطاء العلاج أو الإجراء، باستخدام معرفين معتمدين وفق سياسة المنشأة، وليس رقم الغرفة وحده."},{"q":"ما أهمية التوثيق التمريضي؟","analysis":"يسأل عن الغرض من الشيء ودوره (أهمية التوثيق التمريضي). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يوفر سجلًا دقيقًا وفي الوقت المناسب للتقييم والرعاية والاستجابة، ويدعم استمرارية الرعاية والتواصل والمساءلة."}]},{"n":"الطب والعلوم الصحية","t":"uni","d":"المعرفة الأساسية بالصحة والتقييم والسلامة السريرية.","q":[{"q":"ما الفرق بين العلامة والعَرَض؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (العلامة والعَرَض). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"العلامة ملاحظة أو قياس يمكن التحقق منه مثل ارتفاع الحرارة، أما العَرَض فهو ما يشعر به المريض ويصفه مثل الألم."},{"q":"ما الفرق بين الحساسية والآثار الجانبية؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الحساسية والآثار الجانبية). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الحساسية استجابة مناعية تجاه مادة معينة، بينما الأثر الجانبي تأثير غير مقصود للدواء لا يكون بالضرورة مناعيًا."},{"q":"ما المقصود بالوقاية الأولية؟","analysis":"سؤال تعريفي في مجال الطب والعلوم الصحية: «ما المقصود بالوقاية الأولية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"إجراءات تمنع حدوث المرض من الأساس، مثل التطعيم والتثقيف الصحي وتقليل عوامل الخطر."},{"q":"كيف تحافظ على سرية معلومات المريض؟","analysis":"سؤال عملي: «كيف تحافظ على سرية معلومات المريض؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أصل إلى المعلومات عند الحاجة المهنية فقط، وأشاركها عبر القنوات المصرح بها مع الأشخاص المخولين، وأتبع الأنظمة وسياسات المنشأة."},{"q":"ماذا تفعل إذا لم تعرف إجابة سريرية؟","analysis":"سؤال تعريفي في مجال الطب والعلوم الصحية: «ماذا تفعل إذا لم تعرف إجابة سريرية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"أصرّح بحدود معرفتي، وأرجع إلى مصدر أو مشرف موثوق، ولا أخمّن في قرار قد يؤثر على سلامة المريض."}]},{"n":"الأمن السيبراني","t":"uni","d":"حماية الأنظمة والبيانات واكتشاف التهديدات والاستجابة لها.","q":[{"q":"ما مثلث CIA؟","analysis":"سؤال تعريفي في مجال الأمن السيبراني: «ما مثلث CIA؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"السرية Confidentiality، والسلامة أو التكامل Integrity، والتوافر Availability؛ وهي أهداف أساسية لأمن المعلومات."},{"q":"ما التصيد الاحتيالي؟","analysis":"سؤال تعريفي في مجال الأمن السيبراني: «ما التصيد الاحتيالي؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"محاولة خداع المستخدم برسالة أو موقع مزيف لدفعه إلى كشف معلومات أو فتح ملف ضار؛ يُتعامل معه بالتحقق والإبلاغ وعدم التفاعل مع الرابط المشبوه."},{"q":"ما الفرق بين التشفير والتجزئة Hashing؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (التشفير والتجزئة Hashing). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"التشفير قابل للعكس بمفتاح مناسب، أما دالة التجزئة فتنتج قيمة ملخصة لا يُفترض استرجاع الأصل منها مباشرة، وتستخدم مثلًا للتحقق من السلامة وتخزين كلمات المرور مع آليات مناسبة."},{"q":"ماذا تفعل عند الاشتباه بحادث أمني؟","analysis":"سؤال تعريفي في مجال الأمن السيبراني: «ماذا تفعل عند الاشتباه بحادث أمني؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"أتبع خطة الاستجابة المعتمدة، وأبلغ فريق الأمن فورًا، وأحافظ على الأدلة، ولا أحذف السجلات أو أغيّر النظام عشوائيًا."},{"q":"لماذا نستخدم المصادقة متعددة العوامل؟","analysis":"سؤال تعليلي: «لماذا نستخدم المصادقة متعددة العوامل؟» المقصود: ألا تحفظ الحكم فقط بل تفهم سببه. ابدأ بالسبب الرئيسي ثم اذكر ما قد يحدث لو لم يُراعَ.","a":"لإضافة عامل تحقق آخر غير كلمة المرور، مما يصعّب الاستيلاء على الحساب حتى لو انكشفت كلمة المرور."}]},{"n":"تقنية الحاسب والدعم الفني (كلية تقنية)","t":"tech","d":"تشخيص الأعطال وصيانة الأجهزة وأنظمة التشغيل.","q":[{"q":"كيف تشخّص جهازًا لا يعمل؟","analysis":"سؤال عملي: «كيف تشخّص جهازًا لا يعمل؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أتحقق من مصدر الطاقة والكابل والمقبس ومؤشرات التشغيل، ثم أعزل السبب خطوة بخطوة وفق إجراءات السلامة وأوثق النتيجة."},{"q":"ما الفرق بين RAM والتخزين؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (RAM والتخزين). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"RAM ذاكرة مؤقتة سريعة تستخدمها البرامج أثناء التشغيل وتفقد محتواها غالبًا عند انقطاع الطاقة، أما SSD أو HDD فيحفظ البيانات بصورة دائمة."},{"q":"ما وظيفة نظام التشغيل؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة نظام التشغيل). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يدير موارد الجهاز مثل المعالج والذاكرة والأجهزة والملفات، ويوفر خدمات لتشغيل التطبيقات والتفاعل مع المستخدم."},{"q":"ما فائدة النسخ الاحتياطي؟","analysis":"يسأل عن الغرض من الشيء ودوره (فائدة النسخ الاحتياطي). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يسمح باستعادة البيانات بعد الحذف أو التلف أو الهجمات؛ ويجب اختبار الاستعادة وحماية النسخ وتحديد دوريتها."},{"q":"كيف تتعامل مع طلب دعم فني؟","analysis":"سؤال عملي: «كيف تتعامل مع طلب دعم فني؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أجمع وصف المشكلة ورسائل الخطأ ووقت بدايتها، أحدد نطاق التأثير، أجرّب خطوات آمنة مع المستخدم، أو أصعّدها للفريق المختص وأوثق الحل."}]},{"n":"تطوير البرمجيات (كلية تقنية)","t":"tech","d":"البرمجة وتطوير المواقع والتطبيقات واختبارها.","q":[{"q":"ما الفرق بين HTML وCSS وJavaScript؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (HTML وCSS وJavaScript). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"HTML يبني هيكل الصفحة، وCSS ينسّق شكلها، وJavaScript يضيف التفاعل والسلوك."},{"q":"ما المقصود بقاعدة البيانات؟","analysis":"سؤال تعريفي في مجال تطوير البرمجيات: «ما المقصود بقاعدة البيانات؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"مخزن منظم للبيانات يسمح بالإضافة والتعديل والحذف والاستعلام بكفاءة، مثل MySQL."},{"q":"ما فائدة الدوال Functions؟","analysis":"يسأل عن الغرض من الشيء ودوره (فائدة الدوال Functions). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"تجمّع تعليمات مهمة واحدة وتُستدعى عند الحاجة، فتقلل التكرار وتسهّل القراءة والصيانة."},{"q":"كيف تتعامل مع خطأ Bug في برنامجك؟","analysis":"سؤال عملي: «كيف تتعامل مع خطأ Bug في برنامجك؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أكرر الخطأ وأقرأ رسالته، وأعزل الجزء المسبب، وأصلحه، ثم أختبر أن الإصلاح لم يكسر شيئًا آخر."},{"q":"ما أهمية الاختبار قبل تسليم البرنامج؟","analysis":"يسأل عن الغرض من الشيء ودوره (أهمية الاختبار قبل تسليم البرنامج). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يكشف الأخطاء مبكرًا ويرفع الجودة ويقلل تكلفة الإصلاح بعد التسليم."}]},{"n":"الإلكترونيات (كلية تقنية)","t":"tech","d":"الدوائر الإلكترونية والقياس والصيانة.","q":[{"q":"ما وظيفة المقاوم؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة المقاوم). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يحدّ من التيار المار في الدائرة ويقسّم الجهد بحسب قيمته."},{"q":"ما الفرق بين الدايود والترانزستور؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الدايود والترانزستور). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الدايود يسمح بمرور التيار في اتجاه واحد، أما الترانزستور فيعمل كمفتاح أو مضخّم للإشارة."},{"q":"ما وظيفة المكثف؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة المكثف). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يخزّن الشحنة الكهربائية مؤقتًا ويُستخدم في التنعيم والتوقيت والفلترة."},{"q":"كيف تفحص مقاومة بالملتيميتر؟","analysis":"سؤال عملي: «كيف تفحص مقاومة بالملتيميتر؟» المقصود: هل تفكر بخطوات منظمة وتطبّق ما درسته؟ رتّب الإجابة من أول خطوة إلى آخرها، وأضف إجراءات التحقق أو السلامة.","a":"أفصل الطاقة، وأضبط الجهاز على وضع المقاومة، وأوصل المجسّين بطرفي المقاومة، ثم أقارن القراءة بالقيمة المكتوبة."},{"q":"ما أهمية الحماية من الكهرباء الساكنة ESD؟","analysis":"يسأل عن الغرض من الشيء ودوره (أهمية الحماية من الكهرباء الساكنة ESD). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"تفريغ الشحنة قد يتلف المكونات الحساسة دون ظهور العطل فورًا، لذا نستخدم سوار التأريض وسطح عمل معزولًا."}]},{"n":"التبريد والتكييف (كلية تقنية)","t":"tech","d":"أنظمة التكييف والتبريد وصيانتها.","q":[{"q":"ما مراحل دورة التبريد الأساسية؟","analysis":"سؤال تعريفي في مجال التبريد والتكييف: «ما مراحل دورة التبريد الأساسية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"الضاغط، ثم المكثف، ثم صمام التمدد، ثم المبخّر، وتتكرر الدورة."},{"q":"ما وظيفة المبخّر؟","analysis":"يسأل عن الغرض من الشيء ودوره (وظيفة المبخّر). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"يمتص الحرارة من هواء المكان فيتبخر سائل التبريد ويبرّد الهواء."},{"q":"ما أسباب ضعف التبريد في المكيف؟","analysis":"سؤال تعريفي في مجال التبريد والتكييف: «ما أسباب ضعف التبريد في المكيف؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"قد تكون اتساخ الفلاتر، أو نقص غاز التبريد أو تسربه، أو عطل في المروحة أو الضاغط، ويُفحص كل سبب بالترتيب."},{"q":"لماذا ننظف فلاتر المكيف دوريًا؟","analysis":"سؤال تعليلي: «لماذا ننظف فلاتر المكيف دوريًا؟» المقصود: ألا تحفظ الحكم فقط بل تفهم سببه. ابدأ بالسبب الرئيسي ثم اذكر ما قد يحدث لو لم يُراعَ.","a":"لتحسين تدفق الهواء وكفاءة التبريد وتقليل الأعطال واستهلاك الكهرباء."},{"q":"ما احتياطات السلامة عند التعامل مع غاز التبريد؟","analysis":"سؤال تعريفي في مجال التبريد والتكييف: «ما احتياطات السلامة عند التعامل مع غاز التبريد؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"التهوية الجيدة، ولبس القفازات والنظارات، وعدم التعامل مع الأسطوانات المضغوطة دون تدريب، واتباع تعليمات المصنّع."}]},{"n":"اللحام (كلية تقنية)","t":"tech","d":"أعمال اللحام والتشكيل والسلامة.","q":[{"q":"ما أنواع اللحام الشائعة؟","analysis":"سؤال تعريفي في مجال اللحام: «ما أنواع اللحام الشائعة؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"اللحام بالقوس الكهربائي، واللحام بالغاز الخامل MIG وTIG، واللحام بالغاز (الأكسي أسيتيلين)."},{"q":"ما معدات الوقاية الشخصية عند اللحام؟","analysis":"سؤال تعريفي في مجال اللحام: «ما معدات الوقاية الشخصية عند اللحام؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"خوذة بعدسة مناسبة، وقفازات جلدية، وملابس مقاومة للهب، وحذاء سلامة."},{"q":"لماذا ننظف السطح قبل اللحام؟","analysis":"سؤال تعليلي: «لماذا ننظف السطح قبل اللحام؟» المقصود: ألا تحفظ الحكم فقط بل تفهم سببه. ابدأ بالسبب الرئيسي ثم اذكر ما قد يحدث لو لم يُراعَ.","a":"لإزالة الصدأ والدهون التي تسبب فقاعات وضعفًا في الوصلة."},{"q":"ما العيوب الشائعة في اللحام؟","analysis":"سؤال تعريفي في مجال اللحام: «ما العيوب الشائعة في اللحام؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"المسامية والتشققات وعدم الاندماج الكامل، وغالبًا بسبب ضبط خاطئ للتيار أو سرعة الحركة أو تلوث السطح."},{"q":"ماذا تفعل قبل اللحام في مكان مغلق؟","analysis":"سؤال تعريفي في مجال اللحام: «ماذا تفعل قبل اللحام في مكان مغلق؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"أؤمّن التهوية وسحب الأبخرة، وأزيل المواد القابلة للاشتعال، وأوفّر طفاية حريق، وأحصل على تصريح العمل."}]},{"n":"السلامة المهنية (كلية تقنية)","t":"tech","d":"السلامة والصحة في مواقع العمل.","q":[{"q":"ما المقصود بالسلامة والصحة المهنية؟","analysis":"سؤال تعريفي في مجال السلامة المهنية: «ما المقصود بالسلامة والصحة المهنية؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"منع الإصابات والأمراض الناتجة عن العمل بتحديد المخاطر والسيطرة عليها."},{"q":"ما الفرق بين الخطر والمخاطرة؟","analysis":"يطلب السؤال التمييز بين مفهومين متقاربين (الخطر والمخاطرة). المقصود: قياس دقة فهمك للأساسيات. عرّف كل طرف بجملة، ثم اذكر نقطة الاختلاف، ثم مثالًا.","a":"الخطر مصدر محتمل للضرر، والمخاطرة هي احتمال حدوث الضرر مع شدته."},{"q":"ما أنواع طفايات الحريق الشائعة؟","analysis":"سؤال تعريفي في مجال السلامة المهنية: «ما أنواع طفايات الحريق الشائعة؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"ماء، ورغوة، وبودرة جافة، وثاني أكسيد الكربون، ويُختار النوع حسب نوع الحريق."},{"q":"ماذا تفعل عند وقوع حادث في موقع العمل؟","analysis":"سؤال تعريفي في مجال السلامة المهنية: «ماذا تفعل عند وقوع حادث في موقع العمل؟» المقصود: قياس معرفتك بالمفهوم الأساسي وقدرتك على شرحه ببساطة. ابدأ بتعريف مختصر ثم أضف مثالًا أو تطبيقًا.","a":"أؤمّن المكان وأنقذ المصابين دون تعريض نفسي للخطر، وأبلغ المسؤول والطوارئ، ثم أوثّق الحادث."},{"q":"ما أهمية تقرير الحوادث وشبه الحوادث؟","analysis":"يسأل عن الغرض من الشيء ودوره (أهمية تقرير الحوادث وشبه الحوادث). المقصود: التأكد أنك تعرف سبب وجوده وفائدته العملية، لا تعريفه فقط. اذكر الدور ثم مثالًا للاستخدام.","a":"لمعرفة الأسباب ومنع تكرارها قبل أن تقع إصابة."}]}],"prep":[{"id":"before","name":"قبل المقابلة","img":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20160%22%3E%3Crect%20width%3D%22400%22%20height%3D%22160%22%20rx%3D%2214%22%20fill%3D%22%23dfeae3%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%2230%22%20width%3D%22110%22%20height%3D%22100%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%223%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%2230%22%20width%3D%22110%22%20height%3D%2226%22%20rx%3D%228%22%20fill%3D%22%230e4d45%22%2F%3E%3Cg%20fill%3D%22%23e3a21a%22%3E%3Ccircle%20cx%3D%2265%22%20cy%3D%2280%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%2280%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%2280%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2265%22%20cy%3D%22107%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22107%22%20r%3D%227%22%2F%3E%3C%2Fg%3E%3Crect%20x%3D%22200%22%20y%3D%2222%22%20width%3D%22130%22%20height%3D%22116%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%223%22%2F%3E%3Cg%20stroke%3D%22%230e4d45%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M216%2052l8%208%2014-16M216%2082l8%208%2014-16M216%20112l8%208%2014-16M250%2052h60M250%2082h60M250%20112h60%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E","groups":[{"title":"قبل المقابلة بأسبوع","kind":"list","items":["اقرأ الوصف الوظيفي وحدد أهم 3 مهارات مطلوبة","ابحث عن الجهة: نشاطها وخدماتها وآخر أخبارها","راجع سيرتك الذاتية وتأكد أن كل معلومة فيها تستطيع شرحها","جهّز 3 مواقف حقيقية بصيغة STAR (مشكلة، عمل جماعي، إنجاز)","اطلع على متوسط الرواتب لوظيفتك ومدينتك"]},{"title":"قبل المقابلة بيوم","kind":"list","items":["تدرّب على الأسئلة الشائعة بصوت عالٍ أو مع صديق","جهّز سؤالين أو ثلاثة لتسألها للجنة","جهّز أوراقك: الهوية، نسخ السيرة، الشهادات، خطاب الدعوة","اعرف مكان المقابلة وطريقك ووقت الوصول المتوقع","جهّز ملابسك واكوِها، واشحن جوالك","نم مبكرًا"]},{"title":"إن كانت المقابلة عن بُعد","kind":"list","items":["اختبر الكاميرا والمايك والإنترنت قبلها بساعة","اختر مكانًا هادئًا وخلفية مرتبة وإضاءة أمامك","ادخل الرابط قبل الموعد بخمس دقائق","جهّز نسخة من سيرتك وورقة ملاحظات أمامك"]}]},{"id":"outfit","name":"اللبس والمظهر","img":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20160%22%3E%3Crect%20width%3D%22400%22%20height%3D%22160%22%20rx%3D%2214%22%20fill%3D%22%23dfeae3%22%2F%3E%3Cpath%20d%3D%22M150%2030l25-14c8%2012%2042%2012%2050%200l25%2014%2030%2030-24%2018-14-12v76H158V66l-14%2012-24-18z%22%20fill%3D%22%23fff%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M200%2024v40%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2280%22%20r%3D%223%22%20fill%3D%22%23e3a21a%22%2F%3E%3Cpath%20d%3D%22M300%20120h60c6%200%2010%206%2010%2012v6h-70z%22%20fill%3D%22%230e4d45%22%2F%3E%3C%2Fsvg%3E","groups":[{"title":"القاعدة العامة","kind":"list","items":["الزم الرسمي والمرتب، فالأفضل أن تزيد في الرسمية على أن تقلّ","تأكد أن الملابس نظيفة ومكوية وبمقاسك","اسأل عن الزي المطلوب إن كانت الوظيفة ميدانية أو فنية"]},{"title":"للرجال","kind":"list","items":["ثوب أبيض نظيف مع شماغ أو غترة مرتبة، أو بدلة رسمية حسب الجهة","حذاء نظيف ولون هادئ","شعر ولحية مرتبان، وأظافر قصيرة","عطر خفيف غير نفّاذ"]},{"title":"للنساء","kind":"list","items":["لبس رسمي محتشم بألوان هادئة، وعباءة مرتبة حسب مكان المقابلة","مكياج وعطر خفيفان","حقيبة بسيطة تتسع لأوراقك فقط","حذاء مريح تمشي به براحة"]},{"title":"للمقابلة عن بُعد","kind":"list","items":["البس كاملًا وليس القميص فقط، فقد تحتاج للوقوف","تجنب الألوان اللامعة والأنماط المزدحمة أمام الكاميرا"]}]},{"id":"arrive","name":"الوصول والدخول","img":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20160%22%3E%3Crect%20width%3D%22400%22%20height%3D%22160%22%20rx%3D%2214%22%20fill%3D%22%23dfeae3%22%2F%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2280%22%20r%3D%2250%22%20fill%3D%22%23fff%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M110%2080V50M110%2080l22%2012%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%2226%22%20width%3D%2290%22%20height%3D%22110%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%224%22%2F%3E%3Ccircle%20cx%3D%22324%22%20cy%3D%2282%22%20r%3D%225%22%20fill%3D%22%23e3a21a%22%2F%3E%3Cpath%20d%3D%22M180%2080h50m-12-12l12%2012-12%2012%22%20stroke%3D%22%23e3a21a%22%20stroke-width%3D%225%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E","groups":[{"title":"الوصول","kind":"list","items":["اخرج مبكرًا واحسب الزحام ومكان الموقف","صِل قبل الموعد بنحو 15 دقيقة، لا أبكر بكثير ولا متأخرًا","إن تأخرت بسبب ظرف طارئ، اتصل وأبلغهم فورًا"]},{"title":"عند الدخول","kind":"list","items":["أغلق الجوال أو اجعله صامتًا","عامل الاستقبال والموظفين باحترام، فقد يُسألون عن انطباعهم","سلّم بتحية الإسلام وصافح إذا بادروا بذلك، وأجب بهدوء","اجلس بعد أن يُشار إليك، وبظهر مستقيم"]},{"title":"أثناء الحديث","kind":"list","items":["انظر إلى من يسألك وابتسم بشكل طبيعي","لا تقاطع، واستمع للسؤال كاملًا قبل الإجابة","اجعل الإجابة بين دقيقة ودقيقتين","اختم بشكر اللجنة وتأكيد اهتمامك بالوظيفة"]}]},{"id":"mistakes","name":"أخطاء شائعة","img":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20160%22%3E%3Crect%20width%3D%22400%22%20height%3D%22160%22%20rx%3D%2214%22%20fill%3D%22%23dfeae3%22%2F%3E%3Cpath%20d%3D%22M200%2022l70%20116H130z%22%20fill%3D%22%23f6e6e1%22%20stroke%3D%22%239c3b2e%22%20stroke-width%3D%225%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M200%2062v36%22%20stroke%3D%22%239c3b2e%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22118%22%20r%3D%225%22%20fill%3D%22%239c3b2e%22%2F%3E%3C%2Fsvg%3E","groups":[{"title":"أخطاء قبل المقابلة وعند الدخول","kind":"pairs","items":["التأخر أو الوصول دون معرفة المكان | اعرف الطريق قبل يوم، وصِل قبل الموعد بربع ساعة","استخدام الجوال أو اللهجة المتساهلة جدًا | جوالك صامت، ولغة مهذبة واضحة","المبالغة أو الكذب في السيرة | كن صادقًا، فالمعلومة قد تُتحقق منها بسهولة"]},{"title":"أخطاء في الإجابة","kind":"pairs","items":["حفظ الإجابات حرفيًا | احفظ الأفكار الرئيسة فقط، وتكلم بأسلوبك","إجابات عامة مثل «أنا مجتهد» دون دليل | أضف موقفًا حقيقيًا يثبت كل صفة","إجابات طويلة تتشعب | قدّم الخلاصة أولًا ثم التفصيل في دقيقة أو دقيقتين","الصمت أو الارتباك عند سؤال لا تعرفه | اعترف بحدود معرفتك وبيّن كيف ستتعلمه"]},{"title":"أخطاء في الحديث والأسئلة","kind":"pairs","items":["انتقاد الجهة أو المدير السابق | تحدث عن ما تعلمته وما تطمح إليه","أن تكون أول أسئلتك عن الراتب والإجازات | اسأل عن الدور والمهام أولًا، وناقش الراتب عندما يُفتح الموضوع","الإجابة بـ «لا أسئلة عندي» | جهّز سؤالين عن الفريق أو المهام أو التطوير"]}]},{"id":"surprise","name":"أسئلة غير متوقعة","img":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20160%22%3E%3Crect%20width%3D%22400%22%20height%3D%22160%22%20rx%3D%2214%22%20fill%3D%22%23dfeae3%22%2F%3E%3Crect%20x%3D%2260%22%20y%3D%2228%22%20width%3D%22150%22%20height%3D%2280%22%20rx%3D%2216%22%20fill%3D%22%23fff%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M90%20108l-4%2026%2028-26%22%20fill%3D%22%23fff%22%20stroke%3D%22%230e4d45%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ctext%20x%3D%22135%22%20y%3D%2286%22%20font-size%3D%2252%22%20text-anchor%3D%22middle%22%20fill%3D%22%23e3a21a%22%20font-family%3D%22Arial%22%20font-weight%3D%22700%22%3E%3F%3C%2Ftext%3E%3Crect%20x%3D%22230%22%20y%3D%2260%22%20width%3D%22120%22%20height%3D%2266%22%20rx%3D%2214%22%20fill%3D%22%230e4d45%22%2F%3E%3Cpath%20d%3D%22M250%20126l6%2020%2022-20%22%20fill%3D%22%230e4d45%22%2F%3E%3Cpath%20d%3D%22M252%2093h76%22%20stroke%3D%22%23fff%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E","groups":[{"title":"طريقة التعامل (4 خطوات)","kind":"list","items":["توقف لحظة: خذ نفسًا وقل «سؤال جيد، دقيقة أفكر».","أعد صياغة السؤال لتتأكد أنك فهمته وتكسب وقتًا للتفكير.","رتّب الجواب: اختر نقطتين أو ثلاثًا فقط ولا تتشعب.","اربطه بالوظيفة: اختم بما يخدم صورتك المهنية."]},{"title":"أمثلة وطريقة التعامل معها","kind":"pairs","items":["لو كنت حيوانًا فأي حيوان تكون؟ | اختر صفة مهنية بصدق مثل «النحلة لأنها منظمة وتعمل بروح الفريق».","كم محطة وقود في مدينتك؟ (تقدير) | قسّم المشكلة (السكان، ثم من يملك سيارة، ثم ما تخدمه المحطة) واحسب بصوت مسموع.","ما أكبر خطأ ارتكبته؟ | اختر خطأً حقيقيًا غير كارثي واذكر ما تعلمته.","سؤال لا تعرف جوابه | لا تخمّن؛ قل ما تعرفه ثم «سأتحقق منه بهذه الطريقة»."]},{"title":"جمل تنقذك","kind":"list","items":["«سؤال جيد، اسمحوا لي أفكر لحظة.»","«هل تقصدون ... أم ...؟»","«ما مررت بموقف مماثل، لكن لو حصل سأتصرف هكذا...»","«لا أعرف الإجابة الدقيقة، وسأرجع لمصدر موثوق.»"]}]}]};
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS='mustaed_data',SS='mustaed_admin';
+let DATA,app,escH=null;
+function save(){try{localStorage.setItem(LS,JSON.stringify(DATA));return true}catch(e){alert('تعذر الحفظ، ربما حجم الصورة كبير.');return false}}
+async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function loadData(){
+  let base=DEFAULT;
+  try{const r=await fetch('data.json?'+Date.now());if(r.ok){const j=await r.json();if(j&&j.general&&j.majors&&j.prep&&j.auth)base=j}}catch(e){}
+  let d=null;try{d=JSON.parse(localStorage.getItem(LS))}catch(e){}
+  DATA=(d&&d.general&&d.majors&&d.prep&&d.auth)?d:base;
 }
-function renderPanel(){
-  const p = prep.find(x=>x.id===active), el = $('panel');
-  if(p.type==='check'){
-    el.innerHTML = '<div class="groups">'+p.groups.map(g=>`<div class="group"><h3>${g[0]}</h3><ul>${g[1].map(t=>`<li>${t}</li>`).join('')}</ul></div>`).join('')+'</div>';
-  } else if(p.type==='pairs'){
-    el.innerHTML = '<div class="pairs"><div class="pair"><div class="no">بدل هذا</div><div class="ok"><b>افعل هذا</b></div></div>'+p.pairs.map(x=>`<div class="pair"><div class="no">${x[0]}</div><div class="ok">${x[1]}</div></div>`).join('')+'</div>';
-  } else {
-    el.innerHTML = `<div class="steps"><div><b>1. توقف لحظة</b><p>خذ نفسًا وقل: «سؤال جيد، دقيقة أفكر». الصمت القصير مقبول.</p></div><div><b>2. أعد صياغة السؤال</b><p>تأكد أنك فهمته، وكسب وقتًا للتفكير.</p></div><div><b>3. رتّب الجواب</b><p>اختر نقطتين أو ثلاثًا فقط ولا تتشعب.</p></div><div><b>4. اربطه بالوظيفة</b><p>اختم بما يخدم صورتك المهنية.</p></div></div>
-    <div class="ex"><b>«لو كنت حيوانًا فأي حيوان تكون؟»</b><p>اختر أي صفة مهنية بصدق: «النحلة، لأنها منظمة وتعمل بروح الفريق». الجواب ليس مهمًا بقدر تبريرك له.</p></div>
-    <div class="ex"><b>«كم محطة وقود في مدينتك؟» (سؤال تقدير)</b><p>اللجنة تقيس طريقة تفكيرك لا الرقم. قسّم المشكلة: عدد السكان، نسبة من يملك سيارة، ومتوسط ما تخدمه المحطة، ثم احسب بصوت مسموع.</p></div>
-    <div class="ex"><b>«ما أكبر خطأ ارتكبته؟»</b><p>اختر خطأً حقيقيًا غير كارثي، واذكر ما تعلمته وكيف تغيّر سلوكك بعده.</p></div>
-    <div class="ex"><b>سؤال لا تعرف جوابه</b><p>لا تخمّن بثقة. قل ما تعرفه، ثم: «لا أعرف هذا بالتحديد، لكن سأتحقق منه بهذه الطريقة...».</p></div>
-    <div class="phrases"><b>جمل تنقذك:</b><ul><li>«سؤال جيد، اسمحوا لي أفكر لحظة.»</li><li>«هل تقصدون ... أم ...؟»</li><li>«ما مررت بموقف مماثل، لكن لو حصل سأتصرف هكذا...»</li><li>«لا أعرف الإجابة الدقيقة، وسأرجع لمصدر موثوق وأعطيكم الجواب.»</li></ul></div>`;
-  }
+async function init(){app=$('#app');await loadData();addEventListener('hashchange',route);route()}
+const TITLES={home:'الرئيسية',prep:'جهّز نفسك',interview:'أسئلة المقابلة',majors:'التخصصات',admin:'لوحة الإدارة'};
+function route(){
+  closeModal();
+  const h=(location.hash.replace(/^#\/?/,'')||'home').split('/')[0],k=VIEWS[h]?h:'home';
+  document.querySelectorAll('.bar nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===k));
+  document.title='مستعد | '+TITLES[k];app.innerHTML='';VIEWS[k]();scrollTo(0,0);
 }
-renderTabs(); renderPanel();
-
-/* ---------- الأسئلة العامة ---------- */
-const generalList = $('generalList');
-general.forEach((item,i)=>{
-  const el = document.createElement('article'); el.className='card gen'; el.id='g'+i;
-  el.innerHTML = `<h3>${i+1}. ${item[0]}</h3><details><summary>عرض طريقة الإجابة</summary><p>${item[1]}</p></details>`;
-  generalList.appendChild(el);
-});
-$('randomQ').addEventListener('click',()=>{
-  generalList.querySelectorAll('details').forEach(d=>d.open=false);
-  const i = Math.floor(Math.random()*general.length), el = $('g'+i);
-  el.scrollIntoView({behavior:'smooth',block:'center'});
-  el.style.outline='3px solid var(--saffron)'; setTimeout(()=>el.style.outline='',1800);
-});
-
+/* ---------- الرئيسية ---------- */
+function home(){
+  const n=DATA.majors.reduce((s,m)=>s+m.q.length,0);
+  const cards=[['#/prep','جهّز نفسك للمقابلة','اللبس والوصول والأخطاء الشائعة والأسئلة غير المتوقعة.'],['#/interview','أسئلة المقابلة','أسئلة شائعة مع تحليل المقصد منها وأفضل إجابة.'],['#/majors','أسئلة التخصصات','مجالات جامعية وتقنية، لكل سؤال تحليل وإجابة نموذجية.']];
+  app.innerHTML=`<header class="hero"><div class="wrap"><div><h1>ادخل المقابلة وأنت مستعد.</h1><p>تجهّز بخطوات واضحة، افهم المقصد من كل سؤال قبل أن تجيب، ثم تدرّب على الأسئلة العامة وأسئلة تخصصك.</p><a class="btn main" href="#/prep">ابدأ التجهيز</a></div>
+  <aside class="ticket"><h2>بطاقة الدخول</h2><ul><li><span>أسئلة مقابلات عامة</span><b>${DATA.general.length}</b></li><li><span>مجالًا جامعيًا وتقنيًا</span><b>${DATA.majors.length}</b></li><li><span>سؤال تخصص</span><b>${n}</b></li><li><span>تبويبات تجهيز</span><b>${DATA.prep.length}</b></li></ul></aside></div></header>
+  <div class="wrap"><div class="cards3">${cards.map(c=>`<a class="card" href="${c[0]}"><h3>${c[1]}</h3><p>${c[2]}</p></a>`).join('')}</div></div>`;
+}
+/* ---------- التجهيز ---------- */
+let ptab=0,pstep=0;
+function pairs(items){return'<div class="pairs">'+items.map(s=>{const p=s.split('|');return`<div class="pair"><div class="no">${esc(p[0].trim())}</div><div>${esc(p.slice(1).join('|').trim())}</div></div>`}).join('')+'</div>'}
+function prep(){
+  if(ptab>=DATA.prep.length)ptab=0;const t=DATA.prep[ptab],n=t.groups.length;
+  if(pstep>=n)pstep=0;
+  const g=n?t.groups[pstep]:{title:'لا توجد خطوات بعد',kind:'list',items:[]};
+  const lastTab=ptab===DATA.prep.length-1,lastStep=pstep>=n-1,first=ptab===0&&pstep===0;
+  const total=DATA.prep.reduce((s,x)=>s+x.groups.length,0)||1,done=DATA.prep.slice(0,ptab).reduce((s,x)=>s+x.groups.length,0)+pstep+1;
+  const nextTxt=!lastStep?'التالي ←':(!lastTab?'التالي: '+esc(DATA.prep[ptab+1].name)+' ←':'إنهاء التجهيز ✓');
+  app.innerHTML=`<div class="wrap page"><div class="head"><h2>جهّز نفسك للمقابلة</h2><p>خطوة بخطوة: اقرأ الخطوة ثم اضغط «التالي».</p></div><div class="card"><div class="tabs" role="tablist">${DATA.prep.map((x,i)=>`<button class="tab" role="tab" aria-selected="${i===ptab}" data-i="${i}">${esc(x.name)}</button>`).join('')}</div>
+  <div class="panel">${t.img?`<img class="pimg" src="${esc(t.img)}" alt="${esc(t.name)}">`:''}
+  <div class="meter" aria-hidden="true"><i style="width:${Math.round(done/total*100)}%"></i></div>
+  <div class="small">${esc(t.name)} — الخطوة ${pstep+1} من ${n||1} · الإجمالي ${done} / ${total}</div>
+  <div class="stepbox"><h3>${esc(g.title)}</h3>${g.kind==='pairs'?pairs(g.items):'<ul>'+g.items.map(i=>`<li>${esc(i)}</li>`).join('')+'</ul>'}</div>
+  <div class="mf"><button class="btn line" id="pp"${first?' disabled':''}>→ السابق</button><button class="btn main" id="pn">${nextTxt}</button></div></div></div></div>`;
+  app.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{ptab=+b.dataset.i;pstep=0;prep()});
+  $('#pp').onclick=()=>{if(pstep>0)pstep--;else if(ptab>0){ptab--;pstep=Math.max(DATA.prep[ptab].groups.length-1,0)}prep();scrollTo(0,0)};
+  $('#pn').onclick=()=>{if(!lastStep)pstep++;else if(!lastTab){ptab++;pstep=0}else{location.hash='#/interview';return}prep();scrollTo(0,0)};
+}
+/* ---------- أسئلة المقابلة ---------- */
+function qlist(list,ctx){
+  return`<div class="qlist">${list.map((q,i)=>`<button class="qbtn" data-i="${i}"><b>${i+1}</b><span>${esc(q.q)}</span></button>`).join('')}</div>`;
+}
+function bindQ(list,ctx){app.querySelectorAll('.qbtn').forEach(b=>b.onclick=()=>viewer(list,+b.dataset.i,ctx))}
+function interview(){
+  app.innerHTML=`<div class="wrap page"><div class="head"><h2>أسئلة المقابلة الوظيفية</h2><p>اضغط على السؤال لتقرأ تحليله، ثم اطلب أفضل إجابة وانتقل للسؤال التالي.</p></div>
+  <div class="note"><b>طريقة الإجابة:</b> افهم السؤال، أجب مباشرة، ثم استخدم أسلوب STAR (الموقف، المهمة، الإجراء، النتيجة) واربط الإجابة بالوظيفة. لا تحفظ النص حرفيًا.</div>
+  <div class="tools"><button class="btn dark" id="rnd">سؤال عشوائي للتدريب</button></div>${qlist(DATA.general)}</div>`;
+  bindQ(DATA.general,'أسئلة المقابلة');
+  $('#rnd').onclick=()=>viewer(DATA.general,Math.floor(Math.random()*DATA.general.length),'تدريب عشوائي');
+}
 /* ---------- التخصصات ---------- */
-const grid=$('categoryGrid'), search=$('search'), typeFilter=$('typeFilter'), empty=$('empty');
-const esc = s => s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const openIds = new Set();
-function hl(text,term){
-  const s = esc(text); if(!term) return s;
-  const i = s.toLowerCase().indexOf(esc(term).toLowerCase());
-  return i<0 ? s : s.slice(0,i)+'<mark>'+s.slice(i,i+esc(term).length)+'</mark>'+s.slice(i+esc(term).length);
+let msel=-1,mterm='',mtype='all';
+function majors(){
+  if(msel>=DATA.majors.length)msel=-1;
+  if(msel>=0){const f=DATA.majors[msel];
+    app.innerHTML=`<div class="wrap page"><button class="btn line" id="back">← كل المجالات</button><div class="head" style="margin-top:14px"><span class="tag ${f.t}">${f.t==='uni'?'تخصص جامعي':'كلية تقنية'}</span><h2>${esc(f.n)}</h2><p>${esc(f.d)}</p></div>${qlist(f.q)}</div>`;
+    bindQ(f.q,f.n);$('#back').onclick=()=>{msel=-1;majors()};return}
+  app.innerHTML=`<div class="wrap page"><div class="head"><h2>أسئلة التخصصات الجامعية والكليات التقنية</h2><p>اختر مجالك، ثم افتح أي سؤال لتقرأ تحليله وأفضل إجابة.</p></div>
+  <div class="tools"><input id="s" type="search" placeholder="ابحث عن تخصص أو سؤال..." aria-label="بحث"><select id="t" aria-label="النوع"><option value="all">كل المجالات</option><option value="uni">تخصصات جامعية</option><option value="tech">كليات تقنية</option></select></div>
+  <div class="grid" id="g"></div><div class="empty" id="e" hidden>ما لقينا نتيجة مطابقة.</div><p class="small">الإجابات نماذج تعليمية، وقد تختلف التفاصيل حسب البرنامج والجهة.</p></div>`;
+  $('#s').value=mterm;$('#t').value=mtype;
+  const draw=()=>{const term=mterm.toLowerCase();
+    const res=DATA.majors.map((m,i)=>[m,i]).filter(([m])=>(mtype==='all'||m.t===mtype)&&(!term||(m.n+' '+m.d+' '+m.q.map(q=>q.q+' '+q.a).join(' ')).toLowerCase().includes(term)));
+    $('#g').innerHTML=res.map(([m,i])=>`<button class="card cat" data-i="${i}"><span class="tag ${m.t}">${m.t==='uni'?'تخصص جامعي':'كلية تقنية'}</span><h3>${esc(m.n)}</h3><p>${esc(m.d)}</p><span class="small">${m.q.length} أسئلة</span></button>`).join('');
+    $('#e').hidden=res.length>0;
+    app.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{msel=+b.dataset.i;majors()})};
+  $('#s').oninput=e=>{mterm=e.target.value.trim();draw()};$('#t').onchange=e=>{mtype=e.target.value;draw()};draw();
 }
-function render(){
-  const term = search.value.trim(), lower = term.toLowerCase(), type = typeFilter.value;
-  grid.innerHTML=''; let count=0;
-  data.forEach((d,idx)=>{
-    const hay = (d.n+' '+d.d+' '+d.q.map(q=>q.join(' ')).join(' ')).toLowerCase();
-    if((type==='all'||d.t===type)&&(!lower||hay.includes(lower))){
-      count++;
-      const isOpen = openIds.has(idx) || !!lower;
-      const card = document.createElement('article'); card.className='card cat';
-      const qs = d.q.map((q,i)=>{
-        const match = lower && (q[0]+' '+q[1]).toLowerCase().includes(lower);
-        return `<details class="qa" ${match?'open':''}><summary>${i+1}. ${hl(q[0],term)}</summary><div class="answer"><b>الإجابة النموذجية:</b> ${hl(q[1],term)}<span class="tipline">نصيحة: اشرح الفكرة بأسلوبك، واذكر مثالًا عمليًا إن أمكن.</span></div></details>`;
-      }).join('');
-      card.innerHTML = `<span class="tag ${d.t}">${d.t==='uni'?'تخصص جامعي':'كلية تقنية'}</span><h3>${d.n}</h3><p>${d.d}</p><span class="small">${d.q.length} أسئلة مع إجابات</span><button class="btn open" type="button" aria-expanded="${isOpen}" aria-controls="qs${idx}">${isOpen?'إخفاء الأسئلة':'عرض الأسئلة والإجابات'}</button><div class="qs" id="qs${idx}" ${isOpen?'':'hidden'}>${qs}</div>`;
-      const btn = card.querySelector('button'), box = card.querySelector('.qs');
-      btn.addEventListener('click',()=>{
-        const opening = box.hidden; box.hidden = !opening;
-        opening?openIds.add(idx):openIds.delete(idx);
-        btn.setAttribute('aria-expanded',String(opening));
-        btn.textContent = opening?'إخفاء الأسئلة':'عرض الأسئلة والإجابات';
-      });
-      grid.appendChild(card);
-    }
-  });
-  empty.style.display = count?'none':'block';
+/* ---------- نافذة السؤال ---------- */
+function closeModal(){document.querySelectorAll('.mb').forEach(m=>m.remove());document.body.style.overflow='';if(escH){removeEventListener('keydown',escH);escH=null}}
+function modal(html,cls){
+  closeModal();const m=document.createElement('div');m.className='mb';m.innerHTML=`<div class="modal ${cls||''}" role="dialog" aria-modal="true">${html}</div>`;
+  m.onclick=e=>{if(e.target===m)closeModal()};document.body.appendChild(m);document.body.style.overflow='hidden';
+  escH=e=>{if(e.key==='Escape')closeModal()};addEventListener('keydown',escH);return m;
 }
-search.addEventListener('input',render); typeFilter.addEventListener('change',render); render();
-
-/* ---------- رجوع للأعلى ---------- */
-const topBtn = $('toTop');
-addEventListener('scroll',()=>{topBtn.style.display = scrollY>700?'block':'none'},{passive:true});
-topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+function viewer(list,i,ctx){
+  const m=modal(`<div class="mh"><span class="c"></span><button class="x" aria-label="إغلاق">✕</button></div><h3 class="q"></h3>
+  <div class="sec"><b>تحليل السؤال: ما المقصود منه؟</b><p class="an"></p></div><button class="btn dark tg"></button>
+  <div class="sec best" hidden><b>أفضل إجابة</b><p class="ap"></p></div>
+  <div class="mf"><button class="btn line pv">→ السابق</button><button class="btn main nx">التالي ←</button></div>`);
+  const q=s=>$(s,m);
+  const show=k=>{i=k;q('.c').textContent=ctx+' — '+(i+1)+' / '+list.length;q('.q').textContent=list[i].q;q('.an').textContent=list[i].analysis||'لم يُضف تحليل لهذا السؤال بعد.';
+    q('.ap').textContent=list[i].a;q('.best').hidden=true;q('.tg').textContent='إظهار أفضل إجابة';q('.pv').disabled=i===0;q('.nx').disabled=i===list.length-1;q('.modal').scrollTop=0};
+  q('.tg').onclick=()=>{const h=q('.best').hidden;q('.best').hidden=!h;q('.tg').textContent=h?'إخفاء الإجابة':'إظهار أفضل إجابة'};
+  q('.pv').onclick=()=>show(i-1);q('.nx').onclick=()=>show(i+1);q('.x').onclick=closeModal;show(i);
+}
+/* ---------- لوحة الإدارة ---------- */
+const S={tab:'gen',sub:-1};
+function admin(){sessionStorage.getItem(SS)==='1'?panel():login()}
+function login(){
+  app.innerHTML=`<div class="wrap page"><div class="card login"><h2>لوحة الإدارة</h2><p class="muted">أدخل كلمة السر لإدارة محتوى الموقع.</p><label>كلمة السر<input id="p" type="password" autocomplete="current-password"></label><div class="err" id="er" role="alert"></div><button class="btn main" id="go">دخول</button></div></div>`;
+  const go=async()=>{try{const ok=await sha($('#p').value)===DATA.auth.h;
+    if(ok){sessionStorage.setItem(SS,'1');panel()}else $('#er').textContent='كلمة السر غير صحيحة'}catch(e){$('#er').textContent='يتطلب المتصفح اتصالًا آمنًا (https) لتسجيل الدخول'}};
+  $('#go').onclick=go;$('#p').onkeydown=e=>{if(e.key==='Enter')go()};
+}
+function panel(){
+  const T=[['gen','الأسئلة العامة'],['maj','التخصصات'],['prep','قوائم التجهيز'],['acc','الحساب والبيانات']];
+  app.innerHTML=`<div class="wrap page"><div class="head"><h2>لوحة الإدارة</h2><p>إدارة كاملة للموقع: إضافة وتعديل وحذف. التعديلات تُحفظ في هذا المتصفح، ولنشرها للجميع استخدم «تصدير» في تبويب الحساب.</p></div>
+  <div class="card"><div class="tabs">${T.map(t=>`<button class="tab" aria-selected="${t[0]===S.tab}" data-k="${t[0]}">${t[1]}</button>`).join('')}</div><div class="panel" id="ap"></div></div></div>`;
+  app.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{S.tab=b.dataset.k;S.sub=-1;panel()});
+  ({gen:aGen,maj:aMaj,prep:aPrep,acc:aAcc})[S.tab]($('#ap'));
+}
+function form(title,fields,vals,onSave){
+  const m=modal(`<form class="fm"><div class="mh"><b>${title}</b><button type="button" class="x">✕</button></div>${fields.map(f=>`<label>${f.label}${f.type==='area'?`<textarea name="${f.k}" rows="${f.rows||4}"></textarea>`:f.type==='select'?`<select name="${f.k}">${f.opts.map(o=>`<option value="${o[0]}">${o[1]}</option>`).join('')}</select>`:f.type==='file'?`<input type="file" accept="image/*" name="${f.k}">`:`<input name="${f.k}">`}</label>`).join('')}<div class="mf"><button class="btn main">حفظ</button><button type="button" class="btn line c">إلغاء</button></div></form>`);
+  const fm=$('form',m);
+  fields.forEach(f=>{if(f.type!=='file'){const v=vals[f.k];fm.elements[f.k].value=Array.isArray(v)?v.join('\n'):(v==null?'':v)}else
+    fm.elements[f.k].onchange=e=>{const fl=e.target.files[0];if(!fl)return;if(fl.size>1500000){alert('الصورة كبيرة (أكثر من 1.5 ميجا)');e.target.value='';return}
+      const r=new FileReader();r.onload=()=>{fm.elements[f.target].value=r.result};r.readAsDataURL(fl)}});
+  $('.x',m).onclick=$('.c',m).onclick=closeModal;
+  fm.onsubmit=e=>{e.preventDefault();const v={};
+    fields.forEach(f=>{if(f.type==='file')return;let x=fm.elements[f.k].value.trim();if(f.lines)x=x.split('\n').map(s=>s.trim()).filter(Boolean);v[f.k]=x});
+    if(!String(v[fields[0].k]).length){alert('الحقل الأول مطلوب');return}onSave(v);closeModal()};
+}
+function manage(el,o){
+  el.innerHTML=`<div class="bar2"><button class="btn main" data-a="add">+ إضافة</button>${o.top||''}</div><div class="rows">${o.items.map((x,i)=>`<div class="row"><span>${i+1}. ${o.label(x)}</span><span class="acts">${o.go?`<button class="btn dark sm" data-a="go" data-i="${i}">${o.go}</button>`:''}<button class="btn line sm" data-a="edit" data-i="${i}">تعديل</button><button class="btn del sm" data-a="del" data-i="${i}">حذف</button></span></div>`).join('')||'<p class="muted">لا توجد عناصر بعد.</p>'}</div>`;
+  const done=()=>{save();panel()};
+  el.onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,i=+b.dataset.i;
+    if(a==='add')form('إضافة',o.fields,o.blank(),v=>{o.items.push(v);done()});
+    else if(a==='edit')form('تعديل',o.fields,o.items[i],v=>{Object.assign(o.items[i],v);done()});
+    else if(a==='del'){if(confirm('هل تريد حذف هذا العنصر؟')){o.items.splice(i,1);done()}}
+    else if(a==='go'){o.onGo(i)}else if(a==='back'){S.sub=-1;panel()}};
+}
+const QF=[{k:'q',label:'السؤال'},{k:'analysis',label:'تحليل السؤال (المقصد منه)',type:'area'},{k:'a',label:'أفضل إجابة',type:'area',rows:5}];
+const QB=()=>({q:'',analysis:'',a:''});
+function aGen(el){manage(el,{items:DATA.general,label:x=>esc(x.q),fields:QF,blank:QB})}
+function aMaj(el){
+  if(S.sub>=0&&DATA.majors[S.sub]){const f=DATA.majors[S.sub];el.innerHTML=`<div class="bar2"><button class="btn line" id="bk">← المجالات</button></div><h3 style="margin:12px 0;color:var(--pine)">${esc(f.n)}</h3><div id="sb"></div>`;
+    $('#bk').onclick=()=>{S.sub=-1;panel()};manage($('#sb'),{items:f.q,label:x=>esc(x.q),fields:QF,blank:QB});return}
+  manage(el,{items:DATA.majors,label:x=>`${esc(x.n)} <small class="muted">(${x.t==='uni'?'جامعي':'تقني'} · ${x.q.length} أسئلة)</small>`,go:'الأسئلة',onGo:i=>{S.sub=i;panel()},
+    fields:[{k:'n',label:'اسم المجال'},{k:'t',label:'النوع',type:'select',opts:[['uni','تخصص جامعي'],['tech','كلية تقنية']]},{k:'d',label:'وصف مختصر',type:'area',rows:2}],blank:()=>({n:'',t:'uni',d:'',q:[]})});
+}
+function aPrep(el){
+  if(S.sub>=0&&DATA.prep[S.sub]){const t=DATA.prep[S.sub];el.innerHTML=`<div class="bar2"><button class="btn line" id="bk">← التبويبات</button></div><h3 style="margin:12px 0;color:var(--pine)">${esc(t.name)}</h3><div id="sb"></div>`;
+    $('#bk').onclick=()=>{S.sub=-1;panel()};
+    manage($('#sb'),{items:t.groups,label:x=>`${esc(x.title)} <small class="muted">(${x.kind==='pairs'?'جدول':'قائمة'} · ${x.items.length})</small>`,
+      fields:[{k:'title',label:'عنوان الخطوة'},{k:'kind',label:'الشكل',type:'select',opts:[['list','قائمة نقاط'],['pairs','جدول (الخطأ | الصواب)']]},{k:'items',label:'البنود (كل سطر بند، وللجدول: الخطأ | الصواب)',type:'area',rows:8,lines:true}],blank:()=>({title:'',kind:'list',items:[]})});return}
+  manage(el,{items:DATA.prep,label:x=>esc(x.name),go:'الخطوات',onGo:i=>{S.sub=i;panel()},
+    fields:[{k:'name',label:'اسم التبويب'},{k:'img',label:'رابط الصورة أو الصورة المرفوعة'},{k:'_f',label:'رفع صورة من الجهاز',type:'file',target:'img'}],blank:()=>({name:'',img:'',groups:[]})});
+}
+function dl(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));a.download=name;a.click()}
+function aAcc(el){
+  el.innerHTML=`<h3>تغيير كلمة السر</h3><div class="fm" style="max-width:380px"><label>كلمة السر الحالية<input id="p0" type="password"></label><label>كلمة السر الجديدة (6 أحرف على الأقل)<input id="p1" type="password"></label><div class="err" id="pe" role="alert"></div><button class="btn dark" id="pc">تغيير</button></div>
+  <h3 style="margin-top:26px">البيانات</h3><p class="muted">«تصدير» يحفظ ملف data.json؛ ارفعه بجانب index.html في الاستضافة لتظهر التعديلات لجميع الزوار.</p>
+  <div class="bar2"><button class="btn main" id="ex">تصدير data.json</button><label class="btn line" style="margin:0">استيراد ملف<input id="im" type="file" accept=".json" hidden></label><button class="btn del" id="rs">استرجاع البيانات الأصلية</button><button class="btn line" id="lo">تسجيل الخروج</button></div>`;
+  $('#pc').onclick=async()=>{const e=$('#pe');try{if(await sha($('#p0').value)!==DATA.auth.h){e.textContent='كلمة السر الحالية غير صحيحة';return}
+    if($('#p1').value.length<6){e.textContent='كلمة السر الجديدة قصيرة';return}DATA.auth.h=await sha($('#p1').value);if(save()){e.style.color='var(--pine)';e.textContent='تم تغيير كلمة السر'}}catch(x){e.textContent='تعذر التغيير'}};
+  $('#ex').onclick=()=>dl('data.json',JSON.stringify(DATA,null,1));
+  $('#im').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);if(!(j.general&&j.majors&&j.prep&&j.auth))throw 0;DATA=j;save();alert('تم الاستيراد');panel()}catch(x){alert('الملف غير صالح')}};r.readAsText(f)};
+  $('#rs').onclick=()=>{if(confirm('سيتم حذف كل تعديلاتك في هذا المتصفح. متأكد؟')){localStorage.removeItem(LS);location.reload()}};
+  $('#lo').onclick=()=>{sessionStorage.removeItem(SS);admin()};
+}
+const VIEWS={home,prep,interview,majors,admin};
+init();
 </script>
+</body>
+</html>
+
 </body>
 </html>
